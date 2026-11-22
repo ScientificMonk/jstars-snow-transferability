@@ -69,7 +69,7 @@ U-Net runs on a GPU (see `hpc/` and `rerun/submit_all.sh`).
 * ArcticDEM: Polar Geospatial Center. RGI 7.0 outlines: NSIDC.
 * NVE glaciological mass balance of Nigardsbreen: NVE climate-indicator products.
 * **Reference snow masks, split assignments, trained models and result files** are deposited on Zenodo
-  upon acceptance of the paper (DOI: to be added); until then they are available from the corresponding author
+  upon acceptance of the paper (DOI: [10.5281/zenodo.24448827](https://doi.org/10.5281/zenodo.24448827)); until then they are available from the corresponding author
   on reasonable request.
 
 ## Notes
