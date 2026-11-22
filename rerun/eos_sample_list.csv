@@ -1,0 +1,326 @@
+scenario,split,sample,patches,valid_px
+mixed,test,02082019_T32VMP_norway_Hellstugubrean,2,27937
+mixed,test,02082019_T32VMP_norway_HolÃ¥breen_C,4,60301
+mixed,test,02082019_T32VMP_norway_Nigardsbreen,12,281827
+mixed,test,05082019_T32VMP_norway_Austdalsbreen,6,103355
+mixed,test,22072021_T32VMP_norway_Hellstugubrean,2,27937
+mixed,test,22072021_T32VMP_norway_HolÃ¥breen_B,4,87595
+mixed,test,22072021_T32VMP_norway_Juvfonne,1,1494
+mixed,test,22082017_T32VLP_norway_Tunsbergdalsbreen,35,474396
+mixed,test,22082017_T32VMP_norway_MEMURUBREEN Ø_B,1,6471
+mixed,test,22082017_T32VMP_norway_Vestre Memurubrean,4,85569
+mixed,test,26072018_T32VLP_norway_Austerdalsbreen,9,197668
+mixed,test,26072018_T32VMP_norway_HolÃ¥breen_C,4,60301
+mixed,test,26082020_T32VLP_norway_Nigardsbreen,16,418500
+mixed,test,26082020_T32VMP_norway_HolÃ¥breen_B,4,87595
+mixed,test,26082020_T32VMP_norway_Vestre Memurubrean,4,85569
+mixed,test,26082021_T32VLP_norway_Austerdalsbreen,9,197670
+mixed,test,27082019_T32VLP_norway_Tunsbergdalsbreen,35,474396
+mixed,test,28082021_T32VMP_norway_Austdalsbreen,6,57287
+mixed,test,28082021_T32VMP_norway_MEMURUBREEN Ø_A,1,1773
+mixed,test,31082022_T32VLP_norway_Nigardsbreen,16,418500
+mixed,test,31082022_T32VMP_norway_Austre Memurubrean,4,58833
+mixed,test,31082022_T32VMP_norway_HolÃ¥breen_A,1,17397
+mixed,train,02082019_T32VMP_norway_Austre Memurubrean,4,58833
+mixed,train,02082019_T32VMP_norway_HolÃ¥breen_A,1,17397
+mixed,train,02082019_T32VMP_norway_HolÃ¥breen_B,4,87595
+mixed,train,02082019_T32VMP_norway_Juvfonne,1,1494
+mixed,train,02082019_T32VMP_norway_MEMURUBREEN Ø_A,1,1773
+mixed,train,02082019_T32VMP_norway_MEMURUBREEN Ø_B,1,6471
+mixed,train,02082019_T32VMP_norway_Tunsbergdalsbreen,7,90250
+mixed,train,05082019_T32VMP_norway_HolÃ¥breen_A,1,17397
+mixed,train,05082019_T32VMP_norway_HolÃ¥breen_C,4,60301
+mixed,train,05082019_T32VMP_norway_Nigardsbreen,12,281827
+mixed,train,05082019_T32VMP_norway_Tunsbergdalsbreen,7,90250
+mixed,train,22072021_T32VMP_norway_Austdalsbreen,6,103355
+mixed,train,22072021_T32VMP_norway_HolÃ¥breen_A,1,17397
+mixed,train,22072021_T32VMP_norway_MEMURUBREEN Ø_A,1,1773
+mixed,train,22072021_T32VMP_norway_MEMURUBREEN Ø_B,1,6471
+mixed,train,22072021_T32VMP_norway_Nigardsbreen,12,281827
+mixed,train,22072021_T32VMP_norway_Tunsbergdalsbreen,7,90250
+mixed,train,22072021_T32VMP_norway_Vestre Memurubrean,4,85569
+mixed,train,22082017_T32VLP_norway_Austerdalsbreen,9,197648
+mixed,train,22082017_T32VMP_norway_Austdalsbreen,6,103355
+mixed,train,22082017_T32VMP_norway_Hellstugubrean,2,27937
+mixed,train,22082017_T32VMP_norway_HolÃ¥breen_B,4,87595
+mixed,train,22082017_T32VMP_norway_HolÃ¥breen_C,4,60301
+mixed,train,22082017_T32VMP_norway_Juvfonne,1,1494
+mixed,train,22082017_T32VMP_norway_MEMURUBREEN Ø_A,1,1773
+mixed,train,22082017_T32VMP_norway_Nigardsbreen,12,281827
+mixed,train,22082017_T32VMP_norway_Tunsbergdalsbreen,7,90250
+mixed,train,26072018_T32VLP_norway_Nigardsbreen,16,418500
+mixed,train,26072018_T32VMP_norway_HolÃ¥breen_A,1,17397
+mixed,train,26072018_T32VMP_norway_HolÃ¥breen_B,4,87595
+mixed,train,26072018_T32VMP_norway_Nigardsbreen,12,281827
+mixed,train,26072018_T32VMP_norway_Tunsbergdalsbreen,7,90250
+mixed,train,26082020_T32VLP_norway_Tunsbergdalsbreen,35,474396
+mixed,train,26082020_T32VMP_norway_Austdalsbreen,6,103355
+mixed,train,26082020_T32VMP_norway_Austre Memurubrean,4,58833
+mixed,train,26082020_T32VMP_norway_Hellstugubrean,2,27937
+mixed,train,26082020_T32VMP_norway_HolÃ¥breen_A,1,17397
+mixed,train,26082020_T32VMP_norway_HolÃ¥breen_C,4,60301
+mixed,train,26082020_T32VMP_norway_Nigardsbreen,12,281827
+mixed,train,26082020_T32VMP_norway_Tunsbergdalsbreen,7,90250
+mixed,train,26082021_T32VLP_norway_Nigardsbreen,16,418500
+mixed,train,27082019_T32VLP_norway_Austerdalsbreen,9,197670
+mixed,train,28082021_T32VMP_norway_Austre Memurubrean,4,58833
+mixed,train,28082021_T32VMP_norway_Hellstugubrean,2,27937
+mixed,train,28082021_T32VMP_norway_HolÃ¥breen_A,1,17397
+mixed,train,28082021_T32VMP_norway_HolÃ¥breen_C,4,60301
+mixed,train,28082021_T32VMP_norway_Juvfonne,1,1494
+mixed,train,28082021_T32VMP_norway_Vestre Memurubrean,4,85569
+mixed,train,31082022_T32VLP_norway_Tunsbergdalsbreen,35,474396
+mixed,train,31082022_T32VMP_norway_Austdalsbreen,6,103355
+mixed,train,31082022_T32VMP_norway_Hellstugubrean,2,27937
+mixed,train,31082022_T32VMP_norway_HolÃ¥breen_B,4,87595
+mixed,train,31082022_T32VMP_norway_Juvfonne,1,1494
+mixed,train,31082022_T32VMP_norway_MEMURUBREEN Ø_A,1,1773
+mixed,train,31082022_T32VMP_norway_MEMURUBREEN Ø_B,1,6471
+mixed,train,31082022_T32VMP_norway_Tunsbergdalsbreen,7,90250
+mixed,train,31082022_T32VMP_norway_Vestre Memurubrean,4,85569
+mixed,val,02082019_T32VMP_norway_Austdalsbreen,6,103355
+mixed,val,02082019_T32VMP_norway_Vestre Memurubrean,4,85569
+mixed,val,05082019_T32VMP_norway_HolÃ¥breen_B,4,87595
+mixed,val,22072021_T32VMP_norway_Austre Memurubrean,4,58833
+mixed,val,22072021_T32VMP_norway_HolÃ¥breen_C,4,60301
+mixed,val,22082017_T32VLP_norway_Nigardsbreen,16,418500
+mixed,val,22082017_T32VMP_norway_Austre Memurubrean,4,58833
+mixed,val,22082017_T32VMP_norway_HolÃ¥breen_A,1,17397
+mixed,val,26072018_T32VLP_norway_Tunsbergdalsbreen,35,474396
+mixed,val,26072018_T32VMP_norway_Austdalsbreen,6,103355
+mixed,val,26082020_T32VLP_norway_Austerdalsbreen,9,197670
+mixed,val,26082020_T32VMP_norway_Juvfonne,1,1494
+mixed,val,26082020_T32VMP_norway_MEMURUBREEN Ø_A,1,1773
+mixed,val,26082021_T32VLP_norway_Tunsbergdalsbreen,35,474396
+mixed,val,27082019_T32VLP_norway_Nigardsbreen,16,418500
+mixed,val,28082021_T32VMP_norway_HolÃ¥breen_B,4,87595
+mixed,val,28082021_T32VMP_norway_MEMURUBREEN Ø_B,1,6471
+mixed,val,31082022_T32VLP_norway_Austerdalsbreen,9,197670
+mixed,val,31082022_T32VMP_norway_HolÃ¥breen_C,4,60301
+mixed,val,31082022_T32VMP_norway_Nigardsbreen,12,281827
+spatial,test,02082019_T32VMP_norway_Hellstugubrean,2,27937
+spatial,test,02082019_T32VMP_norway_HolÃ¥breen_B,4,87595
+spatial,test,02082019_T32VMP_norway_Nigardsbreen,12,281827
+spatial,test,05082019_T32VMP_norway_Hellstugubrean,2,0
+spatial,test,05082019_T32VMP_norway_HolÃ¥breen_B,4,87595
+spatial,test,05082019_T32VMP_norway_Nigardsbreen,12,281827
+spatial,test,22072021_T32VMP_norway_Hellstugubrean,2,27937
+spatial,test,22072021_T32VMP_norway_HolÃ¥breen_B,4,87595
+spatial,test,22072021_T32VMP_norway_Nigardsbreen,12,281827
+spatial,test,22082017_T32VLP_norway_Nigardsbreen,16,418500
+spatial,test,22082017_T32VMP_norway_Hellstugubrean,2,27937
+spatial,test,22082017_T32VMP_norway_HolÃ¥breen_B,4,87595
+spatial,test,22082017_T32VMP_norway_Nigardsbreen,12,281827
+spatial,test,26072018_T32VLP_norway_Nigardsbreen,16,418500
+spatial,test,26072018_T32VMP_norway_Hellstugubrean,2,0
+spatial,test,26072018_T32VMP_norway_HolÃ¥breen_B,4,87595
+spatial,test,26072018_T32VMP_norway_Nigardsbreen,12,281827
+spatial,test,26082020_T32VLP_norway_Nigardsbreen,16,418500
+spatial,test,26082020_T32VMP_norway_Hellstugubrean,2,27937
+spatial,test,26082020_T32VMP_norway_HolÃ¥breen_B,4,87595
+spatial,test,26082020_T32VMP_norway_Nigardsbreen,12,281827
+spatial,test,26082021_T32VLP_norway_Nigardsbreen,16,418500
+spatial,test,27082019_T32VLP_norway_Nigardsbreen,16,418500
+spatial,test,28082021_T32VMP_norway_Hellstugubrean,2,27937
+spatial,test,28082021_T32VMP_norway_HolÃ¥breen_B,4,87595
+spatial,test,31082022_T32VLP_norway_Nigardsbreen,16,418500
+spatial,test,31082022_T32VMP_norway_Hellstugubrean,2,27937
+spatial,test,31082022_T32VMP_norway_HolÃ¥breen_B,4,87595
+spatial,test,31082022_T32VMP_norway_Nigardsbreen,12,281827
+spatial,train,02082019_T32VMP_norway_Austdalsbreen,6,103355
+spatial,train,02082019_T32VMP_norway_HolÃ¥breen_A,1,17397
+spatial,train,02082019_T32VMP_norway_Juvfonne,1,1494
+spatial,train,02082019_T32VMP_norway_MEMURUBREEN Ø_A,1,1773
+spatial,train,02082019_T32VMP_norway_MEMURUBREEN Ø_B,1,6471
+spatial,train,02082019_T32VMP_norway_Tunsbergdalsbreen,7,90250
+spatial,train,02082019_T32VMP_norway_Vestre Memurubrean,4,85569
+spatial,train,05082019_T32VMP_norway_Austdalsbreen,6,103355
+spatial,train,05082019_T32VMP_norway_HolÃ¥breen_A,1,17397
+spatial,train,05082019_T32VMP_norway_Juvfonne,1,0
+spatial,train,05082019_T32VMP_norway_MEMURUBREEN Ø_A,1,0
+spatial,train,05082019_T32VMP_norway_MEMURUBREEN Ø_B,1,0
+spatial,train,05082019_T32VMP_norway_Tunsbergdalsbreen,7,90250
+spatial,train,05082019_T32VMP_norway_Vestre Memurubrean,4,0
+spatial,train,22072021_T32VMP_norway_Austdalsbreen,6,103355
+spatial,train,22072021_T32VMP_norway_HolÃ¥breen_A,1,17397
+spatial,train,22072021_T32VMP_norway_Juvfonne,1,1494
+spatial,train,22072021_T32VMP_norway_MEMURUBREEN Ø_A,1,1773
+spatial,train,22072021_T32VMP_norway_MEMURUBREEN Ø_B,1,6471
+spatial,train,22072021_T32VMP_norway_Tunsbergdalsbreen,7,90250
+spatial,train,22072021_T32VMP_norway_Vestre Memurubrean,4,85569
+spatial,train,22082017_T32VLP_norway_Tunsbergdalsbreen,35,474396
+spatial,train,22082017_T32VMP_norway_Austdalsbreen,6,103355
+spatial,train,22082017_T32VMP_norway_HolÃ¥breen_A,1,17397
+spatial,train,22082017_T32VMP_norway_Juvfonne,1,1494
+spatial,train,22082017_T32VMP_norway_MEMURUBREEN Ø_A,1,1773
+spatial,train,22082017_T32VMP_norway_MEMURUBREEN Ø_B,1,6471
+spatial,train,22082017_T32VMP_norway_Tunsbergdalsbreen,7,90250
+spatial,train,22082017_T32VMP_norway_Vestre Memurubrean,4,85569
+spatial,train,26072018_T32VLP_norway_Tunsbergdalsbreen,35,474396
+spatial,train,26072018_T32VMP_norway_Austdalsbreen,6,103355
+spatial,train,26072018_T32VMP_norway_HolÃ¥breen_A,1,17397
+spatial,train,26072018_T32VMP_norway_Juvfonne,1,0
+spatial,train,26072018_T32VMP_norway_MEMURUBREEN Ø_A,1,0
+spatial,train,26072018_T32VMP_norway_MEMURUBREEN Ø_B,1,0
+spatial,train,26072018_T32VMP_norway_Tunsbergdalsbreen,7,90250
+spatial,train,26072018_T32VMP_norway_Vestre Memurubrean,4,0
+spatial,train,26082020_T32VLP_norway_Tunsbergdalsbreen,35,474396
+spatial,train,26082020_T32VMP_norway_Austdalsbreen,6,103355
+spatial,train,26082020_T32VMP_norway_HolÃ¥breen_A,1,17397
+spatial,train,26082020_T32VMP_norway_Juvfonne,1,1494
+spatial,train,26082020_T32VMP_norway_MEMURUBREEN Ø_A,1,1773
+spatial,train,26082020_T32VMP_norway_MEMURUBREEN Ø_B,1,6471
+spatial,train,26082020_T32VMP_norway_Tunsbergdalsbreen,7,90250
+spatial,train,26082020_T32VMP_norway_Vestre Memurubrean,4,85569
+spatial,train,26082021_T32VLP_norway_Tunsbergdalsbreen,35,474396
+spatial,train,27082019_T32VLP_norway_Tunsbergdalsbreen,35,474396
+spatial,train,28082021_T32VMP_norway_Austdalsbreen,6,57287
+spatial,train,28082021_T32VMP_norway_HolÃ¥breen_A,1,17397
+spatial,train,28082021_T32VMP_norway_Juvfonne,1,1494
+spatial,train,28082021_T32VMP_norway_MEMURUBREEN Ø_A,1,1773
+spatial,train,28082021_T32VMP_norway_MEMURUBREEN Ø_B,1,6471
+spatial,train,28082021_T32VMP_norway_Tunsbergdalsbreen,7,0
+spatial,train,28082021_T32VMP_norway_Vestre Memurubrean,4,85569
+spatial,train,31082022_T32VLP_norway_Tunsbergdalsbreen,35,474396
+spatial,train,31082022_T32VMP_norway_Austdalsbreen,6,103355
+spatial,train,31082022_T32VMP_norway_HolÃ¥breen_A,1,17397
+spatial,train,31082022_T32VMP_norway_Juvfonne,1,1494
+spatial,train,31082022_T32VMP_norway_MEMURUBREEN Ø_A,1,1773
+spatial,train,31082022_T32VMP_norway_MEMURUBREEN Ø_B,1,6471
+spatial,train,31082022_T32VMP_norway_Tunsbergdalsbreen,7,90250
+spatial,train,31082022_T32VMP_norway_Vestre Memurubrean,4,85569
+spatial,val,02082019_T32VMP_norway_Austre Memurubrean,4,58833
+spatial,val,02082019_T32VMP_norway_HolÃ¥breen_C,4,60301
+spatial,val,05082019_T32VMP_norway_Austre Memurubrean,4,0
+spatial,val,05082019_T32VMP_norway_HolÃ¥breen_C,4,60301
+spatial,val,22072021_T32VMP_norway_Austre Memurubrean,4,58833
+spatial,val,22072021_T32VMP_norway_HolÃ¥breen_C,4,60301
+spatial,val,22082017_T32VLP_norway_Austerdalsbreen,9,197648
+spatial,val,22082017_T32VMP_norway_Austre Memurubrean,4,58833
+spatial,val,22082017_T32VMP_norway_HolÃ¥breen_C,4,60301
+spatial,val,26072018_T32VLP_norway_Austerdalsbreen,9,197668
+spatial,val,26072018_T32VMP_norway_Austre Memurubrean,4,0
+spatial,val,26072018_T32VMP_norway_HolÃ¥breen_C,4,60301
+spatial,val,26082020_T32VLP_norway_Austerdalsbreen,9,197670
+spatial,val,26082020_T32VMP_norway_Austre Memurubrean,4,58833
+spatial,val,26082020_T32VMP_norway_HolÃ¥breen_C,4,60301
+spatial,val,26082021_T32VLP_norway_Austerdalsbreen,9,197670
+spatial,val,27082019_T32VLP_norway_Austerdalsbreen,9,197670
+spatial,val,28082021_T32VMP_norway_Austre Memurubrean,4,58833
+spatial,val,28082021_T32VMP_norway_HolÃ¥breen_C,4,60301
+spatial,val,31082022_T32VLP_norway_Austerdalsbreen,9,197670
+spatial,val,31082022_T32VMP_norway_Austre Memurubrean,4,58833
+spatial,val,31082022_T32VMP_norway_HolÃ¥breen_C,4,60301
+temporal,test,26082020_T32VLP_norway_Austerdalsbreen,9,197670
+temporal,test,26082020_T32VLP_norway_Nigardsbreen,16,418500
+temporal,test,26082020_T32VLP_norway_Tunsbergdalsbreen,35,474396
+temporal,test,26082020_T32VMP_norway_Austdalsbreen,6,103355
+temporal,test,26082020_T32VMP_norway_Austre Memurubrean,4,58833
+temporal,test,26082020_T32VMP_norway_Hellstugubrean,2,27937
+temporal,test,26082020_T32VMP_norway_HolÃ¥breen_A,1,17397
+temporal,test,26082020_T32VMP_norway_HolÃ¥breen_B,4,87595
+temporal,test,26082020_T32VMP_norway_HolÃ¥breen_C,4,60301
+temporal,test,26082020_T32VMP_norway_Juvfonne,1,1494
+temporal,test,26082020_T32VMP_norway_MEMURUBREEN Ø_A,1,1773
+temporal,test,26082020_T32VMP_norway_MEMURUBREEN Ø_B,1,6471
+temporal,test,26082020_T32VMP_norway_Nigardsbreen,12,281827
+temporal,test,26082020_T32VMP_norway_Tunsbergdalsbreen,7,90250
+temporal,test,26082020_T32VMP_norway_Vestre Memurubrean,4,85569
+temporal,train,02082019_T32VMP_norway_Austdalsbreen,6,103355
+temporal,train,02082019_T32VMP_norway_Austre Memurubrean,4,58833
+temporal,train,02082019_T32VMP_norway_Hellstugubrean,2,27937
+temporal,train,02082019_T32VMP_norway_HolÃ¥breen_A,1,17397
+temporal,train,02082019_T32VMP_norway_HolÃ¥breen_B,4,87595
+temporal,train,02082019_T32VMP_norway_HolÃ¥breen_C,4,60301
+temporal,train,02082019_T32VMP_norway_Juvfonne,1,1494
+temporal,train,02082019_T32VMP_norway_MEMURUBREEN Ø_A,1,1773
+temporal,train,02082019_T32VMP_norway_MEMURUBREEN Ø_B,1,6471
+temporal,train,02082019_T32VMP_norway_Nigardsbreen,12,281827
+temporal,train,02082019_T32VMP_norway_Tunsbergdalsbreen,7,90250
+temporal,train,02082019_T32VMP_norway_Vestre Memurubrean,4,85569
+temporal,train,05082019_T32VMP_norway_Austdalsbreen,6,103355
+temporal,train,05082019_T32VMP_norway_Austre Memurubrean,4,0
+temporal,train,05082019_T32VMP_norway_Hellstugubrean,2,0
+temporal,train,05082019_T32VMP_norway_HolÃ¥breen_A,1,17397
+temporal,train,05082019_T32VMP_norway_HolÃ¥breen_B,4,87595
+temporal,train,05082019_T32VMP_norway_HolÃ¥breen_C,4,60301
+temporal,train,05082019_T32VMP_norway_Juvfonne,1,0
+temporal,train,05082019_T32VMP_norway_MEMURUBREEN Ø_A,1,0
+temporal,train,05082019_T32VMP_norway_MEMURUBREEN Ø_B,1,0
+temporal,train,05082019_T32VMP_norway_Nigardsbreen,12,281827
+temporal,train,05082019_T32VMP_norway_Tunsbergdalsbreen,7,90250
+temporal,train,05082019_T32VMP_norway_Vestre Memurubrean,4,0
+temporal,train,22072021_T32VMP_norway_Austdalsbreen,6,103355
+temporal,train,22072021_T32VMP_norway_Austre Memurubrean,4,58833
+temporal,train,22072021_T32VMP_norway_Hellstugubrean,2,27937
+temporal,train,22072021_T32VMP_norway_HolÃ¥breen_A,1,17397
+temporal,train,22072021_T32VMP_norway_HolÃ¥breen_B,4,87595
+temporal,train,22072021_T32VMP_norway_HolÃ¥breen_C,4,60301
+temporal,train,22072021_T32VMP_norway_Juvfonne,1,1494
+temporal,train,22072021_T32VMP_norway_MEMURUBREEN Ø_A,1,1773
+temporal,train,22072021_T32VMP_norway_MEMURUBREEN Ø_B,1,6471
+temporal,train,22072021_T32VMP_norway_Nigardsbreen,12,281827
+temporal,train,22072021_T32VMP_norway_Tunsbergdalsbreen,7,90250
+temporal,train,22072021_T32VMP_norway_Vestre Memurubrean,4,85569
+temporal,train,22082017_T32VLP_norway_Austerdalsbreen,9,197648
+temporal,train,22082017_T32VLP_norway_Nigardsbreen,16,418500
+temporal,train,22082017_T32VLP_norway_Tunsbergdalsbreen,35,474396
+temporal,train,22082017_T32VMP_norway_Austdalsbreen,6,103355
+temporal,train,22082017_T32VMP_norway_Austre Memurubrean,4,58833
+temporal,train,22082017_T32VMP_norway_Hellstugubrean,2,27937
+temporal,train,22082017_T32VMP_norway_HolÃ¥breen_A,1,17397
+temporal,train,22082017_T32VMP_norway_HolÃ¥breen_B,4,87595
+temporal,train,22082017_T32VMP_norway_HolÃ¥breen_C,4,60301
+temporal,train,22082017_T32VMP_norway_Juvfonne,1,1494
+temporal,train,22082017_T32VMP_norway_MEMURUBREEN Ø_A,1,1773
+temporal,train,22082017_T32VMP_norway_MEMURUBREEN Ø_B,1,6471
+temporal,train,22082017_T32VMP_norway_Nigardsbreen,12,281827
+temporal,train,22082017_T32VMP_norway_Tunsbergdalsbreen,7,90250
+temporal,train,22082017_T32VMP_norway_Vestre Memurubrean,4,85569
+temporal,train,26072018_T32VLP_norway_Austerdalsbreen,9,197668
+temporal,train,26072018_T32VLP_norway_Nigardsbreen,16,418500
+temporal,train,26072018_T32VLP_norway_Tunsbergdalsbreen,35,474396
+temporal,train,26072018_T32VMP_norway_Austdalsbreen,6,103355
+temporal,train,26072018_T32VMP_norway_Austre Memurubrean,4,0
+temporal,train,26072018_T32VMP_norway_Hellstugubrean,2,0
+temporal,train,26072018_T32VMP_norway_HolÃ¥breen_A,1,17397
+temporal,train,26072018_T32VMP_norway_HolÃ¥breen_B,4,87595
+temporal,train,26072018_T32VMP_norway_HolÃ¥breen_C,4,60301
+temporal,train,26072018_T32VMP_norway_Juvfonne,1,0
+temporal,train,26072018_T32VMP_norway_MEMURUBREEN Ø_A,1,0
+temporal,train,26072018_T32VMP_norway_MEMURUBREEN Ø_B,1,0
+temporal,train,26072018_T32VMP_norway_Nigardsbreen,12,281827
+temporal,train,26072018_T32VMP_norway_Tunsbergdalsbreen,7,90250
+temporal,train,26072018_T32VMP_norway_Vestre Memurubrean,4,0
+temporal,train,26082021_T32VLP_norway_Austerdalsbreen,9,197670
+temporal,train,26082021_T32VLP_norway_Nigardsbreen,16,418500
+temporal,train,26082021_T32VLP_norway_Tunsbergdalsbreen,35,474396
+temporal,train,27082019_T32VLP_norway_Austerdalsbreen,9,197670
+temporal,train,27082019_T32VLP_norway_Nigardsbreen,16,418500
+temporal,train,27082019_T32VLP_norway_Tunsbergdalsbreen,35,474396
+temporal,train,28082021_T32VMP_norway_Austdalsbreen,6,57287
+temporal,train,28082021_T32VMP_norway_Austre Memurubrean,4,58833
+temporal,train,28082021_T32VMP_norway_Hellstugubrean,2,27937
+temporal,train,28082021_T32VMP_norway_HolÃ¥breen_A,1,17397
+temporal,train,28082021_T32VMP_norway_HolÃ¥breen_B,4,87595
+temporal,train,28082021_T32VMP_norway_HolÃ¥breen_C,4,60301
+temporal,train,28082021_T32VMP_norway_Juvfonne,1,1494
+temporal,train,28082021_T32VMP_norway_MEMURUBREEN Ø_A,1,1773
+temporal,train,28082021_T32VMP_norway_MEMURUBREEN Ø_B,1,6471
+temporal,train,28082021_T32VMP_norway_Tunsbergdalsbreen,7,0
+temporal,train,28082021_T32VMP_norway_Vestre Memurubrean,4,85569
+temporal,val,31082022_T32VLP_norway_Austerdalsbreen,9,197670
+temporal,val,31082022_T32VLP_norway_Nigardsbreen,16,418500
+temporal,val,31082022_T32VLP_norway_Tunsbergdalsbreen,35,474396
+temporal,val,31082022_T32VMP_norway_Austdalsbreen,6,103355
+temporal,val,31082022_T32VMP_norway_Austre Memurubrean,4,58833
+temporal,val,31082022_T32VMP_norway_Hellstugubrean,2,27937
+temporal,val,31082022_T32VMP_norway_HolÃ¥breen_A,1,17397
+temporal,val,31082022_T32VMP_norway_HolÃ¥breen_B,4,87595
+temporal,val,31082022_T32VMP_norway_HolÃ¥breen_C,4,60301
+temporal,val,31082022_T32VMP_norway_Juvfonne,1,1494
+temporal,val,31082022_T32VMP_norway_MEMURUBREEN Ø_A,1,1773
+temporal,val,31082022_T32VMP_norway_MEMURUBREEN Ø_B,1,6471
+temporal,val,31082022_T32VMP_norway_Nigardsbreen,12,281827
+temporal,val,31082022_T32VMP_norway_Tunsbergdalsbreen,7,90250
+temporal,val,31082022_T32VMP_norway_Vestre Memurubrean,4,85569
