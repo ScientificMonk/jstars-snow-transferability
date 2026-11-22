@@ -1,7 +1,7 @@
 """NIR threshold and SNOMAP (paper Sec. IV-A).
 
 NIR    : snow if B8 > tau, tau in {0.00, 0.01, ..., 1.00}, tau chosen by IoU on VALIDATION.
-SNOMAP : snow if NDSI > t1 and B8 > t2, (t1, t2) on the same 0.01 grid over [0,1]^2, chosen on VALIDATION.
+SNOMAP : snow if NDSI > 0.4 and B8 > t2 (R1: t1 fixed at the SNOMAP value; t2 on the 0.01 grid, chosen on VALIDATION).
 Then the chosen thresholds are applied once to the TEST split.  Deterministic (no seed).
 
 The full grid is evaluated exactly with histograms: for a value v and tau_k = k/100,
@@ -13,6 +13,11 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import common as C
 
 GRID = np.round(np.arange(0, 101) / 100, 2)
+# R1: SNOMAP uses the NDSI threshold of its definition (NDSI > 0.4, Hall et al. 1995) and selects only tau_NIR on
+# validation. Within glacier outlines firn and ice also have NDSI ~0.9, so the validation IoU is flat in tau_NDSI and a
+# joint grid search is ill-posed. R1_SNOMAP_NDSI=joint restores the joint (tau_NDSI, tau_NIR) search.
+_nd = os.environ.get("R1_SNOMAP_NDSI", "0.4")
+NDSI_FIXED = None if _nd == "joint" else float(_nd)
 
 
 def _bin(v):
@@ -56,7 +61,11 @@ def run(group, scen, method):
     snomap = method == "SNOMAP"
     tp, fp, fn = _grid_counts(val, snomap)
     iou = tp / np.maximum(tp + fp + fn, 1)
-    k = np.unravel_index(np.argmax(iou), iou.shape)
+    if snomap and NDSI_FIXED is not None:          # R1: tau_NDSI fixed at the SNOMAP value, only tau_NIR selected
+        kd = int(round(NDSI_FIXED * 100))
+        k = (kd, int(np.argmax(iou[kd])))
+    else:
+        k = np.unravel_index(np.argmax(iou), iou.shape)
     if snomap:
         t_ndsi, t_nir = float(GRID[k[0]]), float(GRID[k[1]])
         pred = lambda X: (_ndsi(X) > t_ndsi) & (X[:, C.B8] > t_nir)
@@ -70,7 +79,9 @@ def run(group, scen, method):
     if abs(grid_check) > 1e-6:
         print(f"WARNING grid/direct mismatch {grid_check:.2e}", flush=True)
     C.save_result(method, group, scen, 0, dict(
-        params=params, selection="max IoU on validation, 0.01 grid", val=valm, test=testm,
+        params=params, val=valm, test=testm,
+        selection=("tau_NDSI fixed at %.2f (Hall et al. 1995); tau_NIR: max IoU on validation, 0.01 grid" % NDSI_FIXED
+                   if snomap and NDSI_FIXED is not None else "max IoU on validation, 0.01 grid"),
         grid_check=grid_check, val_iou_grid=iou.tolist() if not snomap else None,
         audit_val=C.label_audit(val), audit_test=C.label_audit(test)))
 

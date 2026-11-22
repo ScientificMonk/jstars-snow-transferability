@@ -104,7 +104,10 @@ def classical():
     for g, s in SCEN:
         stem = C.SCENARIOS[(g, s)]
         te = C.load_tiles(stem, "test"); elev = elevation(stem, te)
+        only = os.environ.get("R1_PS_METHODS")                 # e.g. R1_PS_METHODS=SNOMAP re-scores one method only
         for m in ("NIR", "SNOMAP", "KMeans", "SVM", "RandomForest", "GradientBoosting"):
+            if only and m not in only.split(","):
+                continue
             for f in results(m, g, s):
                 rec = json.load(open(f)); prm = rec["params"]
                 if m == "NIR":

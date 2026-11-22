@@ -1,6 +1,6 @@
 # R1 re-run vs. paper (test IoU, pooled)
 
-46/60 cells re-run. Within ±0.01 of the paper: 17; within ±0.02: 17; off by more than 0.05: 17.
+46/60 cells re-run. Within ±0.01 of the paper: 18; within ±0.02: 18; off by more than 0.05: 16.
 
 Protocol: rerun/PROTOCOL.md. Per-run details (thresholds, K, seeds, epochs, data files, code commit): rerun/results/.
 
@@ -12,12 +12,12 @@ Protocol: rerun/PROTOCOL.md. Per-run details (thresholds, K, seeds, epochs, data
 | NIR | All-Year/spatial | 0.7541 | 0.8174 | +0.0633 | 0.9126 | 0.8869 | 0.8995 | 1 | {"tau_nir": 0.39} |
 | NIR | All-Year/temporal | 0.5886 | 0.7665 | +0.1779 | 0.7665 | 1.0000 | 0.8678 | 1 | {"tau_nir": 0.03} |
 | NIR | All-Year/mixed | 0.5923 | 0.8773 | +0.2850 | 0.9005 | 0.9716 | 0.9347 | 1 | {"tau_nir": 0.5} |
-| SNOMAP | End-of-Summer/spatial | 0.8428 | 0.8784 | +0.0356 | 0.9046 | 0.9680 | 0.9352 | 1 | {"tau_ndsi": 0.82, "tau_nir": 0.51} |
-| SNOMAP | End-of-Summer/temporal | 0.8788 | 0.0771 | -0.8017 | 0.6479 | 0.0805 | 0.1432 | 1 | {"tau_ndsi": 0.93, "tau_nir": 0.51} |
-| SNOMAP | End-of-Summer/mixed | 0.8754 | 0.8794 | +0.0040 | 0.9047 | 0.9691 | 0.9358 | 1 | {"tau_ndsi": 0.83, "tau_nir": 0.5} |
-| SNOMAP | All-Year/spatial | 0.8767 | 0.8192 | -0.0575 | 0.9148 | 0.8869 | 0.9006 | 1 | {"tau_ndsi": 0.2, "tau_nir": 0.39} |
-| SNOMAP | All-Year/temporal | 0.6727 | 0.7262 | +0.0535 | 0.7710 | 0.9258 | 0.8414 | 1 | {"tau_ndsi": 0.57, "tau_nir": 0.03} |
-| SNOMAP | All-Year/mixed | 0.6356 | 0.8794 | +0.2438 | 0.9047 | 0.9691 | 0.9358 | 1 | {"tau_ndsi": 0.83, "tau_nir": 0.5} |
+| SNOMAP | End-of-Summer/spatial | 0.8428 | 0.8833 | +0.0405 | 0.9027 | 0.9763 | 0.9381 | 1 | {"tau_ndsi": 0.4, "tau_nir": 0.51} |
+| SNOMAP | End-of-Summer/temporal | 0.8788 | 0.8699 | -0.0089 | 0.8813 | 0.9853 | 0.9304 | 1 | {"tau_ndsi": 0.4, "tau_nir": 0.51} |
+| SNOMAP | End-of-Summer/mixed | 0.8754 | 0.8777 | +0.0023 | 0.9008 | 0.9716 | 0.9349 | 1 | {"tau_ndsi": 0.4, "tau_nir": 0.5} |
+| SNOMAP | All-Year/spatial | 0.8767 | 0.8191 | -0.0576 | 0.9152 | 0.8864 | 0.9006 | 1 | {"tau_ndsi": 0.4, "tau_nir": 0.39} |
+| SNOMAP | All-Year/temporal | 0.6727 | 0.7805 | +0.1078 | 0.7809 | 0.9993 | 0.8767 | 1 | {"tau_ndsi": 0.4, "tau_nir": 0.03} |
+| SNOMAP | All-Year/mixed | 0.6356 | 0.8777 | +0.2421 | 0.9008 | 0.9716 | 0.9349 | 1 | {"tau_ndsi": 0.4, "tau_nir": 0.5} |
 | KMeans | End-of-Summer/spatial | 0.8452 | 0.8842 | +0.0390 | 0.9051 | 0.9746 | 0.9386 | 1 | {"K": 3} |
 | KMeans | End-of-Summer/temporal | 0.8362 | 0.8657 | +0.0295 | 0.8796 | 0.9821 | 0.9280 | 1 | {"K": 5} |
 | KMeans | End-of-Summer/mixed | 0.8781 | 0.8715 | -0.0066 | 0.8874 | 0.9799 | 0.9313 | 1 | {"K": 4} |

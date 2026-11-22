@@ -32,35 +32,35 @@
     "val_fraction": 0.15,
     "seed": 2026
   },
-  "code_commit": "19d5633",
+  "code_commit": "b27f253",
   "host": "rslab-y2",
   "python": "3.10.12",
-  "finished": "2026-11-21 00:12:44",
+  "finished": "2026-11-22 09:53:58",
   "params": {
-    "tau_ndsi": 0.61,
+    "tau_ndsi": 0.4,
     "tau_nir": 0.51
   },
-  "selection": "max IoU on validation, 0.01 grid",
   "val": {
-    "iou": 0.8706953043321667,
-    "precision": 0.9000396435527518,
-    "recall": 0.963906307397241,
-    "f1": 0.9308788045982749,
-    "tp": 522176,
-    "fp": 57994,
-    "fn": 19553,
-    "tn": 3463509
+    "iou": 0.8695808526791066,
+    "precision": 0.8986306649163586,
+    "recall": 0.9641573554304828,
+    "f1": 0.930241504594999,
+    "tp": 522312,
+    "fp": 58919,
+    "fn": 19417,
+    "tn": 3462584
   },
   "test": {
-    "iou": 0.925493600280738,
-    "precision": 0.9490143197774289,
-    "recall": 0.9739188235774301,
-    "f1": 0.9613052986993055,
-    "tp": 1002180,
-    "fp": 53842,
-    "fn": 26838,
-    "tn": 5077524
+    "iou": 0.9254162700101846,
+    "precision": 0.9488813505404604,
+    "recall": 0.97397324439417,
+    "f1": 0.9612635817243712,
+    "tp": 1002236,
+    "fp": 53993,
+    "fn": 26782,
+    "tn": 5077373
   },
+  "selection": "tau_NDSI fixed at 0.40 (Hall et al. 1995); tau_NIR: max IoU on validation, 0.01 grid",
   "grid_check": 0.0,
   "val_iou_grid": null,
   "audit_val": {
