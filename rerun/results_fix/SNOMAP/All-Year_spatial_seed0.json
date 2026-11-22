@@ -1,0 +1,75 @@
+{
+  "method": "SNOMAP",
+  "group": "All-Year",
+  "scenario": "spatial",
+  "seed": 0,
+  "features": "optical",
+  "excluded_samples": [
+    "28082021_T32VMP_norway_Nigardsbreen",
+    "20210828T104619_T32VMP_norway_Nigardsbreen"
+  ],
+  "data_version": "fix",
+  "dataset": "annual_spatial",
+  "data": {
+    "train": {
+      "file": "annual_spatial_train.hdf5",
+      "bytes": 154265326,
+      "mtime": "2026-11-20 23:09"
+    },
+    "val": {
+      "file": "annual_spatial_val.hdf5",
+      "bytes": 29921414,
+      "mtime": "2026-11-20 23:09"
+    },
+    "test": {
+      "file": "annual_spatial_test.hdf5",
+      "bytes": 134999717,
+      "mtime": "2026-11-20 23:09"
+    }
+  },
+  "code_commit": "19d5633",
+  "host": "rslab-y2",
+  "python": "3.10.12",
+  "finished": "2026-11-21 00:08:07",
+  "params": {
+    "tau_ndsi": 0.2,
+    "tau_nir": 0.39
+  },
+  "selection": "max IoU on validation, 0.01 grid",
+  "val": {
+    "iou": 0.740527207786398,
+    "precision": 0.8867715251185477,
+    "recall": 0.8178600422838993,
+    "f1": 0.8509228749468389,
+    "tp": 1150469,
+    "fp": 146899,
+    "fn": 256213,
+    "tn": 11029331
+  },
+  "test": {
+    "iou": 0.8191866130427312,
+    "precision": 0.9147880801421558,
+    "recall": 0.8868599754181327,
+    "f1": 0.9006075651277775,
+    "tp": 7032287,
+    "fp": 655053,
+    "fn": 897135,
+    "tn": 22755045
+  },
+  "grid_check": -1.2462901192944464e-05,
+  "val_iou_grid": null,
+  "audit_val": {
+    "tiles": 192,
+    "pixels": 12582912,
+    "valid_pixels": 2029682,
+    "snow_pixels": 1406682,
+    "snow_on_invalid_pixels": 0
+  },
+  "audit_test": {
+    "tiles": 488,
+    "pixels": 31339520,
+    "valid_pixels": 10000032,
+    "snow_pixels": 7929422,
+    "snow_on_invalid_pixels": 0
+  }
+}

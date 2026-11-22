@@ -1,0 +1,80 @@
+{
+  "method": "SNOMAP",
+  "group": "Folds",
+  "scenario": "LOGO-Jotunheimen-small",
+  "seed": 0,
+  "features": "optical",
+  "excluded_samples": [
+    "28082021_T32VMP_norway_Nigardsbreen",
+    "20210828T104619_T32VMP_norway_Nigardsbreen"
+  ],
+  "data_version": "fix",
+  "dataset": "fold:glacier:Jotunheimen-small",
+  "data": {
+    "fold": "fold:glacier:Jotunheimen-small",
+    "source": {
+      "train": {
+        "file": "Mixed_norway_train.hdf5",
+        "bytes": 4378454189,
+        "mtime": "2026-11-20 23:09"
+      },
+      "val": {
+        "file": "Mixed_norway_val.hdf5",
+        "bytes": 2307212697,
+        "mtime": "2026-11-20 23:09"
+      },
+      "test": {
+        "file": "Mixed_norway_test.hdf5",
+        "bytes": 2359648511,
+        "mtime": "2026-11-20 23:09"
+      }
+    },
+    "val_fraction": 0.15,
+    "seed": 2026
+  },
+  "code_commit": "19d5633",
+  "host": "rslab-y2",
+  "python": "3.10.12",
+  "finished": "2026-11-21 00:12:43",
+  "params": {
+    "tau_ndsi": 0.82,
+    "tau_nir": 0.5
+  },
+  "selection": "max IoU on validation, 0.01 grid",
+  "val": {
+    "iou": 0.8885080392472829,
+    "precision": 0.924502575615027,
+    "recall": 0.9580200705376718,
+    "f1": 0.9409629408847234,
+    "tp": 793985,
+    "fp": 64839,
+    "fn": 34792,
+    "tn": 4152656
+  },
+  "test": {
+    "iou": 0.6167832326691485,
+    "precision": 0.6732094816578024,
+    "recall": 0.8803642937047065,
+    "f1": 0.7629757907012688,
+    "tp": 217207,
+    "fp": 105437,
+    "fn": 29517,
+    "tn": 4694111
+  },
+  "grid_check": 0.0,
+  "val_iou_grid": null,
+  "audit_val": {
+    "tiles": 77,
+    "pixels": 5046272,
+    "valid_pixels": 1377285,
+    "snow_pixels": 828777,
+    "snow_on_invalid_pixels": 7
+  },
+  "audit_test": {
+    "tiles": 77,
+    "pixels": 5046272,
+    "valid_pixels": 1085991,
+    "snow_pixels": 246724,
+    "snow_on_invalid_pixels": 0
+  }
+}

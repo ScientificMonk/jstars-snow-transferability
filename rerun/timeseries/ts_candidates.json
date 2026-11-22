@@ -1,0 +1,305 @@
+{
+ "2015": [
+  {
+   "date": "2015-08-18",
+   "tile": "T32VLP",
+   "file": "ts_2015_2026/RGI2000-v7.0-G-08-01989_Nigardsbreen_2015-08-18_T32VLP_L1C.tif",
+   "valid_px": 802815,
+   "cloud_mask": null,
+   "cloud_spectral": 0.0003,
+   "snow_fraction": 0.4525
+  }
+ ],
+ "2016": [
+  {
+   "date": "2016-08-22",
+   "tile": "T32VLP",
+   "file": "summer_2016_2025/RGI2000-v7.0-G-08-01989_Nigardsbreen_2016-08-22_T32VLP_L1C.tif",
+   "valid_px": 802815,
+   "cloud_mask": 0.0051,
+   "cloud_spectral": 0.0059,
+   "snow_fraction": 0.4053
+  },
+  {
+   "date": "2016-09-04",
+   "tile": "T32VLP",
+   "file": "summer_2016_2025/RGI2000-v7.0-G-08-01989_Nigardsbreen_2016-09-04_T32VLP_L1C.tif",
+   "valid_px": 802815,
+   "cloud_mask": 0.0,
+   "cloud_spectral": 0.0004,
+   "snow_fraction": 0.408
+  }
+ ],
+ "2017": [
+  {
+   "date": "2017-08-27",
+   "tile": "T32VLP",
+   "file": "summer_2016_2025/RGI2000-v7.0-G-08-01989_Nigardsbreen_2017-08-27_T32VLP_L1C.tif",
+   "valid_px": 802815,
+   "cloud_mask": 0.0,
+   "cloud_spectral": 0.0031,
+   "snow_fraction": 0.3893
+  },
+  {
+   "date": "2017-09-16",
+   "tile": "T32VLP",
+   "file": "summer_2016_2025/RGI2000-v7.0-G-08-01989_Nigardsbreen_2017-09-16_T32VLP_L1C.tif",
+   "valid_px": 802815,
+   "cloud_mask": 0.0,
+   "cloud_spectral": 0.0005,
+   "snow_fraction": 0.4043
+  },
+  {
+   "date": "2017-08-25",
+   "tile": "T32VLP",
+   "file": "summer_2016_2025/RGI2000-v7.0-G-08-01989_Nigardsbreen_2017-08-25_T32VLP_L1C.tif",
+   "valid_px": 802815,
+   "cloud_mask": 0.0,
+   "cloud_spectral": 0.0002,
+   "snow_fraction": 0.4094
+  }
+ ],
+ "2018": [
+  {
+   "date": "2018-07-28",
+   "tile": "T32VLP",
+   "file": "summer_2016_2025/RGI2000-v7.0-G-08-01989_Nigardsbreen_2018-07-28_T32VLP_L1C.tif",
+   "cloud_mask": null,
+   "cloud_spectral": 0.0154,
+   "snow_fraction": 0.3767,
+   "note": "no complete clear scene 1 Aug-30 Sep 2018"
+  },
+  {
+   "date": "2018-07-26",
+   "tile": "T32VLP",
+   "file": "summer_2016_2025/RGI2000-v7.0-G-08-01989_Nigardsbreen_2018-07-26_T32VLP_L1C.tif",
+   "cloud_mask": null,
+   "cloud_spectral": 0.0002,
+   "snow_fraction": 0.4056,
+   "note": "no complete clear scene 1 Aug-30 Sep 2018"
+  }
+ ],
+ "2019": [
+  {
+   "date": "2019-08-27",
+   "tile": "T32VLP",
+   "file": "summer_2016_2025/RGI2000-v7.0-G-08-01989_Nigardsbreen_2019-08-27_T32VLP_L1C.tif",
+   "valid_px": 802815,
+   "cloud_mask": 0.0,
+   "cloud_spectral": 0.0003,
+   "snow_fraction": 0.3027
+  },
+  {
+   "date": "2019-08-05",
+   "tile": "T32VLP",
+   "file": "summer_2016_2025/RGI2000-v7.0-G-08-01989_Nigardsbreen_2019-08-05_T32VLP_L1C.tif",
+   "valid_px": 802815,
+   "cloud_mask": 0.0,
+   "cloud_spectral": 0.0003,
+   "snow_fraction": 0.3743
+  },
+  {
+   "date": "2019-08-02",
+   "tile": "T32VLP",
+   "file": "summer_2016_2025/RGI2000-v7.0-G-08-01989_Nigardsbreen_2019-08-02_T32VLP_L1C.tif",
+   "valid_px": 802815,
+   "cloud_mask": 0.0,
+   "cloud_spectral": 0.0003,
+   "snow_fraction": 0.3881
+  }
+ ],
+ "2020": [
+  {
+   "date": "2020-08-29",
+   "tile": "T32VLP",
+   "file": "summer_2016_2025/RGI2000-v7.0-G-08-01989_Nigardsbreen_2020-08-29_T32VLP_L1C.tif",
+   "valid_px": 802815,
+   "cloud_mask": 0.0,
+   "cloud_spectral": 0.0052,
+   "snow_fraction": 0.3991
+  },
+  {
+   "date": "2020-09-25",
+   "tile": "T32VLP",
+   "file": "summer_2016_2025/RGI2000-v7.0-G-08-01989_Nigardsbreen_2020-09-25_T32VLP_L1C.tif",
+   "valid_px": 802815,
+   "cloud_mask": 0.0154,
+   "cloud_spectral": 0.0128,
+   "snow_fraction": 0.4204
+  },
+  {
+   "date": "2020-08-16",
+   "tile": "T32VLP",
+   "file": "summer_2016_2025/RGI2000-v7.0-G-08-01989_Nigardsbreen_2020-08-16_T32VLP_L1C.tif",
+   "valid_px": 802815,
+   "cloud_mask": 0.0,
+   "cloud_spectral": 0.0006,
+   "snow_fraction": 0.4302
+  }
+ ],
+ "2021": [
+  {
+   "date": "2021-09-13",
+   "tile": "T32VLP",
+   "file": "summer_2016_2025/RGI2000-v7.0-G-08-01989_Nigardsbreen_2021-09-13_T32VLP_L1C.tif",
+   "valid_px": 802815,
+   "cloud_mask": 0.0,
+   "cloud_spectral": 0.0005,
+   "snow_fraction": 0.1871
+  },
+  {
+   "date": "2021-08-31",
+   "tile": "T32VLP",
+   "file": "summer_2016_2025/RGI2000-v7.0-G-08-01989_Nigardsbreen_2021-08-31_T32VLP_L1C.tif",
+   "valid_px": 802815,
+   "cloud_mask": 0.0,
+   "cloud_spectral": 0.0006,
+   "snow_fraction": 0.3309
+  },
+  {
+   "date": "2021-08-29",
+   "tile": "T32VLP",
+   "file": "summer_2016_2025/RGI2000-v7.0-G-08-01989_Nigardsbreen_2021-08-29_T32VLP_L1C.tif",
+   "valid_px": 802815,
+   "cloud_mask": 0.0,
+   "cloud_spectral": 0.0004,
+   "snow_fraction": 0.3445
+  }
+ ],
+ "2022": [
+  {
+   "date": "2022-09-10",
+   "tile": "T32VLP",
+   "file": "summer_2016_2025/RGI2000-v7.0-G-08-01989_Nigardsbreen_2022-09-10_T32VLP_L1C.tif",
+   "valid_px": 802815,
+   "cloud_mask": 0.0176,
+   "cloud_spectral": 0.0005,
+   "snow_fraction": 0.3638
+  },
+  {
+   "date": "2022-08-31",
+   "tile": "T32VLP",
+   "file": "summer_2016_2025/RGI2000-v7.0-G-08-01989_Nigardsbreen_2022-08-31_T32VLP_L1C.tif",
+   "valid_px": 802815,
+   "cloud_mask": 0.0,
+   "cloud_spectral": 0.0005,
+   "snow_fraction": 0.3872
+  },
+  {
+   "date": "2022-09-03",
+   "tile": "T32VLP",
+   "file": "summer_2016_2025/RGI2000-v7.0-G-08-01989_Nigardsbreen_2022-09-03_T32VLP_L1C.tif",
+   "valid_px": 802815,
+   "cloud_mask": 0.0,
+   "cloud_spectral": 0.0002,
+   "snow_fraction": 0.3895
+  }
+ ],
+ "2023": [
+  {
+   "date": "2023-08-31",
+   "tile": "T32VLP",
+   "file": "summer_2016_2025/RGI2000-v7.0-G-08-01989_Nigardsbreen_2023-08-31_T32VLP_L1C.tif",
+   "valid_px": 802815,
+   "cloud_mask": 0.0,
+   "cloud_spectral": 0.0002,
+   "snow_fraction": 0.3526
+  },
+  {
+   "date": "2023-08-01",
+   "tile": "T32VLP",
+   "file": "summer_2016_2025/RGI2000-v7.0-G-08-01989_Nigardsbreen_2023-08-01_T32VLP_L1C.tif",
+   "valid_px": 802815,
+   "cloud_mask": 0.0153,
+   "cloud_spectral": 0.0004,
+   "snow_fraction": 0.4117
+  },
+  {
+   "date": "2023-09-13",
+   "tile": "T32VLP",
+   "file": "summer_2016_2025/RGI2000-v7.0-G-08-01989_Nigardsbreen_2023-09-13_T32VLP_L1C.tif",
+   "valid_px": 802815,
+   "cloud_mask": 0.0,
+   "cloud_spectral": 0.0017,
+   "snow_fraction": 0.4382
+  }
+ ],
+ "2024": [
+  {
+   "date": "2024-09-07",
+   "tile": "T32VLP",
+   "file": "summer_2016_2025/RGI2000-v7.0-G-08-01989_Nigardsbreen_2024-09-07_T32VLP_L1C.tif",
+   "valid_px": 802815,
+   "cloud_mask": 0.0,
+   "cloud_spectral": 0.0041,
+   "snow_fraction": 0.2201
+  },
+  {
+   "date": "2024-09-19",
+   "tile": "T32VLP",
+   "file": "summer_2016_2025/RGI2000-v7.0-G-08-01989_Nigardsbreen_2024-09-19_T32VLP_L1C.tif",
+   "valid_px": 802815,
+   "cloud_mask": 0.0,
+   "cloud_spectral": 0.0006,
+   "snow_fraction": 0.3248
+  }
+ ],
+ "2025": [
+  {
+   "date": "2025-09-07",
+   "tile": "T32VLP",
+   "file": "summer_2016_2025/RGI2000-v7.0-G-08-01989_Nigardsbreen_2025-09-07_T32VLP_L1C.tif",
+   "valid_px": 802815,
+   "cloud_mask": 0.0423,
+   "cloud_spectral": 0.0043,
+   "snow_fraction": 0.3245
+  },
+  {
+   "date": "2025-08-27",
+   "tile": "T32VLP",
+   "file": "summer_2016_2025/RGI2000-v7.0-G-08-01989_Nigardsbreen_2025-08-27_T32VLP_L1C.tif",
+   "valid_px": 802815,
+   "cloud_mask": 0.0,
+   "cloud_spectral": 0.0197,
+   "snow_fraction": 0.3505
+  },
+  {
+   "date": "2025-08-18",
+   "tile": "T32VLP",
+   "file": "summer_2016_2025/RGI2000-v7.0-G-08-01989_Nigardsbreen_2025-08-18_T32VLP_L1C.tif",
+   "valid_px": 802815,
+   "cloud_mask": 0.0,
+   "cloud_spectral": 0.0005,
+   "snow_fraction": 0.3783
+  }
+ ],
+ "2026": [
+  {
+   "date": "2026-09-29",
+   "tile": "T32VLP",
+   "file": "ts_2015_2026/RGI2000-v7.0-G-08-01989_Nigardsbreen_2026-09-29_T32VLP_L1C.tif",
+   "valid_px": 802815,
+   "cloud_mask": null,
+   "cloud_spectral": 0.0077,
+   "snow_fraction": 0.3231
+  },
+  {
+   "date": "2026-08-25",
+   "tile": "T32VLP",
+   "file": "ts_2015_2026/RGI2000-v7.0-G-08-01989_Nigardsbreen_2026-08-25_T32VLP_L1C.tif",
+   "valid_px": 802815,
+   "cloud_mask": null,
+   "cloud_spectral": 0.0003,
+   "snow_fraction": 0.3421
+  },
+  {
+   "date": "2026-08-23",
+   "tile": "T32VLP",
+   "file": "ts_2015_2026/RGI2000-v7.0-G-08-01989_Nigardsbreen_2026-08-23_T32VLP_L1C.tif",
+   "valid_px": 802815,
+   "cloud_mask": null,
+   "cloud_spectral": 0.0004,
+   "snow_fraction": 0.3528
+  }
+ ]
+}

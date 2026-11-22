@@ -1,0 +1,78 @@
+{
+  "method": "SVM",
+  "group": "Folds",
+  "scenario": "LOYO-2022",
+  "seed": 0,
+  "features": "optical",
+  "excluded_samples": [
+    "28082021_T32VMP_norway_Nigardsbreen",
+    "20210828T104619_T32VMP_norway_Nigardsbreen"
+  ],
+  "data_version": "fix",
+  "dataset": "fold:year:2022",
+  "data": {
+    "fold": "fold:year:2022",
+    "source": {
+      "train": {
+        "file": "Mixed_norway_train.hdf5",
+        "bytes": 4378454189,
+        "mtime": "2026-11-20 23:09"
+      },
+      "val": {
+        "file": "Mixed_norway_val.hdf5",
+        "bytes": 2307212697,
+        "mtime": "2026-11-20 23:09"
+      },
+      "test": {
+        "file": "Mixed_norway_test.hdf5",
+        "bytes": 2359648511,
+        "mtime": "2026-11-20 23:09"
+      }
+    },
+    "val_fraction": 0.15,
+    "seed": 2026
+  },
+  "code_commit": "19d5633",
+  "host": "rslab-y3",
+  "python": "3.10.12",
+  "finished": "2026-11-21 08:01:40",
+  "params": {
+    "C": 200,
+    "gamma": "scale",
+    "class_weight": "balanced",
+    "scaler": true
+  },
+  "train_pixels": 38237,
+  "train_snow_fraction": 0.44911996234014173,
+  "fit_seconds": 11.226667881011963,
+  "predict_seconds": 65.41266679763794,
+  "model_file": "/mnt/ws_share/Prashant_mnt/snowline/R1_rerun_models_fix/SVM_Folds_LOYO-2022_seed0.joblib",
+  "val": {
+    "iou": 0.9023987802236539,
+    "precision": 0.9133246598052182,
+    "recall": 0.9869168211746218,
+    "f1": 0.9486957094427534,
+    "tp": 1274835,
+    "fp": 120983,
+    "fn": 16900,
+    "tn": 4354450
+  },
+  "test": {
+    "iou": 0.8815737679280541,
+    "precision": 0.9040620298576554,
+    "recall": 0.9725580766146662,
+    "f1": 0.937060011097862,
+    "tp": 992124,
+    "fp": 105283,
+    "fn": 27994,
+    "tn": 5886951
+  },
+  "audit_test": {
+    "tiles": 107,
+    "pixels": 7012352,
+    "valid_pixels": 1913368,
+    "snow_pixels": 1020118,
+    "snow_on_invalid_pixels": 0
+  },
+  "n_support_vectors": 5265
+}

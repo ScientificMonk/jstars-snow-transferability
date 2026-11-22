@@ -1,0 +1,73 @@
+{
+  "method": "SVM",
+  "group": "All-Year",
+  "scenario": "temporal",
+  "seed": 0,
+  "features": "optical",
+  "excluded_samples": [
+    "28082021_T32VMP_norway_Nigardsbreen",
+    "20210828T104619_T32VMP_norway_Nigardsbreen"
+  ],
+  "data_version": "fix",
+  "dataset": "annual_temporal",
+  "data": {
+    "train": {
+      "file": "annual_temporal_train.hdf5",
+      "bytes": 155984428,
+      "mtime": "2026-11-20 23:09"
+    },
+    "val": {
+      "file": "annual_temporal_val.hdf5",
+      "bytes": 59819925,
+      "mtime": "2026-11-20 23:09"
+    },
+    "test": {
+      "file": "annual_temporal_test.hdf5",
+      "bytes": 103553200,
+      "mtime": "2026-11-20 23:09"
+    }
+  },
+  "code_commit": "19d5633",
+  "host": "rslab-y1",
+  "python": "3.10.12",
+  "finished": "2026-11-21 00:02:14",
+  "params": {
+    "C": 200,
+    "gamma": "scale",
+    "class_weight": "balanced",
+    "scaler": true
+  },
+  "train_pixels": 52497,
+  "train_snow_fraction": 0.7212221650760996,
+  "fit_seconds": 9.11470913887024,
+  "predict_seconds": 278.5148093700409,
+  "model_file": "/mnt/ws_share/Prashant_mnt/snowline/R1_rerun_models_fix/SVM_All-Year_temporal_seed0.joblib",
+  "val": {
+    "iou": 0.9510966431408276,
+    "precision": 0.9804861779371884,
+    "recall": 0.969447218372094,
+    "f1": 0.9749354512852583,
+    "tp": 3227886,
+    "fp": 64242,
+    "fn": 101729,
+    "tn": 15707181
+  },
+  "test": {
+    "iou": 0.9307156676844529,
+    "precision": 0.9618692384701454,
+    "recall": 0.9663706477814603,
+    "f1": 0.9641146889336423,
+    "tp": 5308388,
+    "fp": 210437,
+    "fn": 184730,
+    "tn": 30755044
+  },
+  "audit_test": {
+    "tiles": 581,
+    "pixels": 36458599,
+    "valid_pixels": 7169221,
+    "snow_pixels": 5493118,
+    "snow_on_invalid_pixels": 0
+  },
+  "n_support_vectors": 4190
+}

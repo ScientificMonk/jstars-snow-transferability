@@ -1,0 +1,78 @@
+{
+  "method": "SVM",
+  "group": "Folds",
+  "scenario": "LOGO-Tunsbergdalsbreen",
+  "seed": 0,
+  "features": "optical",
+  "excluded_samples": [
+    "28082021_T32VMP_norway_Nigardsbreen",
+    "20210828T104619_T32VMP_norway_Nigardsbreen"
+  ],
+  "data_version": "fix",
+  "dataset": "fold:glacier:Tunsbergdalsbreen",
+  "data": {
+    "fold": "fold:glacier:Tunsbergdalsbreen",
+    "source": {
+      "train": {
+        "file": "Mixed_norway_train.hdf5",
+        "bytes": 4378454189,
+        "mtime": "2026-11-20 23:09"
+      },
+      "val": {
+        "file": "Mixed_norway_val.hdf5",
+        "bytes": 2307212697,
+        "mtime": "2026-11-20 23:09"
+      },
+      "test": {
+        "file": "Mixed_norway_test.hdf5",
+        "bytes": 2359648511,
+        "mtime": "2026-11-20 23:09"
+      }
+    },
+    "val_fraction": 0.15,
+    "seed": 2026
+  },
+  "code_commit": "19d5633",
+  "host": "rslab-y2",
+  "python": "3.10.12",
+  "finished": "2026-11-21 04:43:13",
+  "params": {
+    "C": 200,
+    "gamma": "scale",
+    "class_weight": "balanced",
+    "scaler": true
+  },
+  "train_pixels": 35972,
+  "train_snow_fraction": 0.47392416323807407,
+  "fit_seconds": 10.543761491775513,
+  "predict_seconds": 66.922114610672,
+  "model_file": "/mnt/ws_share/Prashant_mnt/snowline/R1_rerun_models_fix/SVM_Folds_LOGO-Tunsbergdalsbreen_seed0.joblib",
+  "val": {
+    "iou": 0.8423856916049675,
+    "precision": 0.8757037100340772,
+    "recall": 0.9567858726861038,
+    "f1": 0.9144509702212629,
+    "tp": 327902,
+    "fp": 46542,
+    "fn": 14810,
+    "tn": 2363258
+  },
+  "test": {
+    "iou": 0.9047793941071938,
+    "precision": 0.9465508924834661,
+    "recall": 0.953493758954272,
+    "f1": 0.9500096409130685,
+    "tp": 1601265,
+    "fp": 90419,
+    "fn": 78101,
+    "tn": 15204039
+  },
+  "audit_test": {
+    "tiles": 259,
+    "pixels": 16973824,
+    "valid_pixels": 3478126,
+    "snow_pixels": 1679366,
+    "snow_on_invalid_pixels": 0
+  },
+  "n_support_vectors": 5191
+}

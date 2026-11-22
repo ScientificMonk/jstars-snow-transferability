@@ -1,0 +1,73 @@
+{
+  "method": "SVM",
+  "group": "End-of-Summer",
+  "scenario": "temporal",
+  "seed": 0,
+  "features": "optical",
+  "excluded_samples": [
+    "28082021_T32VMP_norway_Nigardsbreen",
+    "20210828T104619_T32VMP_norway_Nigardsbreen"
+  ],
+  "data_version": "fix",
+  "dataset": "Temporal_norway",
+  "data": {
+    "train": {
+      "file": "Temporal_norway_train.hdf5",
+      "bytes": 6842973085,
+      "mtime": "2026-11-20 23:08"
+    },
+    "val": {
+      "file": "Temporal_norway_val.hdf5",
+      "bytes": 1402692031,
+      "mtime": "2026-11-20 23:09"
+    },
+    "test": {
+      "file": "Temporal_norway_test.hdf5",
+      "bytes": 1402692031,
+      "mtime": "2026-11-20 23:09"
+    }
+  },
+  "code_commit": "19d5633",
+  "host": "rslab-y1",
+  "python": "3.10.12",
+  "finished": "2026-11-21 00:09:33",
+  "params": {
+    "C": 200,
+    "gamma": "scale",
+    "class_weight": "balanced",
+    "scaler": true
+  },
+  "train_pixels": 38001,
+  "train_snow_fraction": 0.43393594905397226,
+  "fit_seconds": 10.010372877120972,
+  "predict_seconds": 130.3419394493103,
+  "model_file": "/mnt/ws_share/Prashant_mnt/snowline/R1_rerun_models_fix/SVM_End-of-Summer_temporal_seed0.joblib",
+  "val": {
+    "iou": 0.8782876506821511,
+    "precision": 0.8979879457196478,
+    "recall": 0.9756302702236408,
+    "f1": 0.9352003675935122,
+    "tp": 995258,
+    "fp": 113062,
+    "fn": 24860,
+    "tn": 5879172
+  },
+  "test": {
+    "iou": 0.860949944426541,
+    "precision": 0.8648032845907639,
+    "recall": 0.9948512681459549,
+    "f1": 0.925280066779922,
+    "tp": 1309083,
+    "fp": 204652,
+    "fn": 6775,
+    "tn": 5491842
+  },
+  "audit_test": {
+    "tiles": 107,
+    "pixels": 7012352,
+    "valid_pixels": 1913368,
+    "snow_pixels": 1315858,
+    "snow_on_invalid_pixels": 0
+  },
+  "n_support_vectors": 4706
+}

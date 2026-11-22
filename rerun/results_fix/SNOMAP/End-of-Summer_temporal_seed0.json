@@ -1,0 +1,75 @@
+{
+  "method": "SNOMAP",
+  "group": "End-of-Summer",
+  "scenario": "temporal",
+  "seed": 0,
+  "features": "optical",
+  "excluded_samples": [
+    "28082021_T32VMP_norway_Nigardsbreen",
+    "20210828T104619_T32VMP_norway_Nigardsbreen"
+  ],
+  "data_version": "fix",
+  "dataset": "Temporal_norway",
+  "data": {
+    "train": {
+      "file": "Temporal_norway_train.hdf5",
+      "bytes": 6842973085,
+      "mtime": "2026-11-20 23:08"
+    },
+    "val": {
+      "file": "Temporal_norway_val.hdf5",
+      "bytes": 1402692031,
+      "mtime": "2026-11-20 23:09"
+    },
+    "test": {
+      "file": "Temporal_norway_test.hdf5",
+      "bytes": 1402692031,
+      "mtime": "2026-11-20 23:09"
+    }
+  },
+  "code_commit": "19d5633",
+  "host": "rslab-y2",
+  "python": "3.10.12",
+  "finished": "2026-11-21 00:03:10",
+  "params": {
+    "tau_ndsi": 0.93,
+    "tau_nir": 0.51
+  },
+  "selection": "max IoU on validation, 0.01 grid",
+  "val": {
+    "iou": 0.8839953500034191,
+    "precision": 0.9267282290879095,
+    "recall": 0.9504233823930173,
+    "f1": 0.9384262546102513,
+    "tp": 969544,
+    "fp": 76657,
+    "fn": 50574,
+    "tn": 5915577
+  },
+  "test": {
+    "iou": 0.07713299447443013,
+    "precision": 0.6478851705073634,
+    "recall": 0.08050792714715417,
+    "f1": 0.14321907298377012,
+    "tp": 105937,
+    "fp": 57575,
+    "fn": 1209921,
+    "tn": 5638919
+  },
+  "grid_check": 0.0,
+  "val_iou_grid": null,
+  "audit_val": {
+    "tiles": 107,
+    "pixels": 7012352,
+    "valid_pixels": 1913368,
+    "snow_pixels": 1020118,
+    "snow_on_invalid_pixels": 0
+  },
+  "audit_test": {
+    "tiles": 107,
+    "pixels": 7012352,
+    "valid_pixels": 1913368,
+    "snow_pixels": 1315858,
+    "snow_on_invalid_pixels": 0
+  }
+}

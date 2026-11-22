@@ -1,0 +1,107 @@
+{
+  "method": "RandomForest+DEM",
+  "group": "End-of-Summer",
+  "scenario": "temporal",
+  "seed": 0,
+  "features": "dem",
+  "excluded_samples": [
+    "28082021_T32VMP_norway_Nigardsbreen",
+    "20210828T104619_T32VMP_norway_Nigardsbreen"
+  ],
+  "data_version": "fix",
+  "dataset": "Temporal_norway",
+  "data": {
+    "train": [
+      {
+        "file": "Temporal_norway_train.hdf5",
+        "bytes": 6842973085,
+        "mtime": "2026-11-20 23:08"
+      },
+      {
+        "file": "Temporal_norway_topo_train.hdf5",
+        "bytes": 66142395,
+        "mtime": "2026-11-17 23:01"
+      }
+    ],
+    "val": [
+      {
+        "file": "Temporal_norway_val.hdf5",
+        "bytes": 1402692031,
+        "mtime": "2026-11-20 23:09"
+      },
+      {
+        "file": "Temporal_norway_topo_val.hdf5",
+        "bytes": 14678993,
+        "mtime": "2026-11-17 23:01"
+      }
+    ],
+    "test": [
+      {
+        "file": "Temporal_norway_test.hdf5",
+        "bytes": 1402692031,
+        "mtime": "2026-11-20 23:09"
+      },
+      {
+        "file": "Temporal_norway_topo_test.hdf5",
+        "bytes": 14678993,
+        "mtime": "2026-11-17 23:01"
+      }
+    ]
+  },
+  "code_commit": "19d5633",
+  "host": "rslab-y3",
+  "python": "3.10.12",
+  "finished": "2026-11-21 02:34:10",
+  "params": {
+    "bootstrap": true,
+    "ccp_alpha": 0.0,
+    "class_weight": null,
+    "criterion": "gini",
+    "max_depth": null,
+    "max_features": "sqrt",
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 1,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "n_estimators": 100,
+    "n_jobs": 8,
+    "oob_score": false,
+    "random_state": 0,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "train_pixels": 380012,
+  "train_snow_fraction": 0.43393366525267624,
+  "fit_seconds": 7.647264719009399,
+  "predict_seconds": 5.442558526992798,
+  "model_file": "/mnt/ws_share/Prashant_mnt/snowline/R1_rerun_models_fix/RandomForest+DEM_End-of-Summer_temporal_seed0.joblib",
+  "val": {
+    "iou": 0.8992041539950552,
+    "precision": 0.933417517315331,
+    "recall": 0.9608339427399575,
+    "f1": 0.9469273243779947,
+    "tp": 980164,
+    "fp": 69917,
+    "fn": 39954,
+    "tn": 5922317
+  },
+  "test": {
+    "iou": 0.8833731026005872,
+    "precision": 0.9020445475924543,
+    "recall": 0.9771046723886619,
+    "f1": 0.938075521393837,
+    "tp": 1285731,
+    "fp": 139621,
+    "fn": 30127,
+    "tn": 5556873
+  },
+  "audit_test": {
+    "tiles": 107,
+    "pixels": 7012352,
+    "valid_pixels": 1913368,
+    "snow_pixels": 1315858,
+    "snow_on_invalid_pixels": 0
+  }
+}

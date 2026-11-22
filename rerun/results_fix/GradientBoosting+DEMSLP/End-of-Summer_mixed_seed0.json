@@ -1,0 +1,109 @@
+{
+  "method": "GradientBoosting+DEMSLP",
+  "group": "End-of-Summer",
+  "scenario": "mixed",
+  "seed": 0,
+  "features": "demslope",
+  "excluded_samples": [
+    "28082021_T32VMP_norway_Nigardsbreen",
+    "20210828T104619_T32VMP_norway_Nigardsbreen"
+  ],
+  "data_version": "fix",
+  "dataset": "Mixed_norway",
+  "data": {
+    "train": [
+      {
+        "file": "Mixed_norway_train.hdf5",
+        "bytes": 4378454189,
+        "mtime": "2026-11-20 23:09"
+      },
+      {
+        "file": "Mixed_norway_topo_train.hdf5",
+        "bytes": 45380029,
+        "mtime": "2026-11-17 23:02"
+      }
+    ],
+    "val": [
+      {
+        "file": "Mixed_norway_val.hdf5",
+        "bytes": 2307212697,
+        "mtime": "2026-11-20 23:09"
+      },
+      {
+        "file": "Mixed_norway_topo_val.hdf5",
+        "bytes": 24421357,
+        "mtime": "2026-11-17 23:03"
+      }
+    ],
+    "test": [
+      {
+        "file": "Mixed_norway_test.hdf5",
+        "bytes": 2359648511,
+        "mtime": "2026-11-20 23:09"
+      },
+      {
+        "file": "Mixed_norway_topo_test.hdf5",
+        "bytes": 24748934,
+        "mtime": "2026-11-17 23:04"
+      }
+    ]
+  },
+  "code_commit": "19d5633",
+  "host": "rslab-y2",
+  "python": "3.10.12",
+  "finished": "2026-11-21 02:51:00",
+  "params": {
+    "ccp_alpha": 0.0,
+    "criterion": "friedman_mse",
+    "init": null,
+    "learning_rate": 0.01,
+    "loss": "log_loss",
+    "max_depth": 3,
+    "max_features": null,
+    "max_leaf_nodes": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 1,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "n_estimators": 5000,
+    "n_iter_no_change": null,
+    "random_state": 0,
+    "subsample": 1.0,
+    "tol": 0.0001,
+    "validation_fraction": 0.1,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "train_pixels": 267642,
+  "train_snow_fraction": 0.4189962711383116,
+  "fit_seconds": 2228.7384884357452,
+  "predict_seconds": 33.90818166732788,
+  "model_file": "/mnt/ws_share/Prashant_mnt/snowline/R1_rerun_models_fix/GradientBoosting+DEMSLP_End-of-Summer_mixed_seed0.joblib",
+  "val": {
+    "iou": 0.9083896198411985,
+    "precision": 0.9482947930927409,
+    "recall": 0.9557261644613452,
+    "f1": 0.9519959764995867,
+    "tp": 1777406,
+    "fp": 96912,
+    "fn": 82338,
+    "tn": 9577680
+  },
+  "test": {
+    "iou": 0.9027611728987399,
+    "precision": 0.9279885674321393,
+    "recall": 0.9707670967550949,
+    "f1": 0.9488959368699317,
+    "tp": 1836404,
+    "fp": 142504,
+    "fn": 55300,
+    "tn": 9762272
+  },
+  "audit_test": {
+    "tiles": 180,
+    "pixels": 11796480,
+    "valid_pixels": 3232371,
+    "snow_pixels": 1891704,
+    "snow_on_invalid_pixels": 2
+  }
+}

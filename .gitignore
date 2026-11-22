@@ -1,0 +1,16 @@
+# data, models and large outputs are not part of the repository
+*.hdf5
+*.h5
+*.keras
+*.pkl
+*.joblib
+*.npz
+*.tif
+*.jp2
+*.SAFE/
+*.gpkg
+__pycache__/
+*.pyc
+.reproenv/
+*.pbs.o
+.DS_Store

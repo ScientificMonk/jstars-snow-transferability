@@ -1,0 +1,78 @@
+{
+  "method": "SVM",
+  "group": "Folds",
+  "scenario": "LOYO-2018",
+  "seed": 0,
+  "features": "optical",
+  "excluded_samples": [
+    "28082021_T32VMP_norway_Nigardsbreen",
+    "20210828T104619_T32VMP_norway_Nigardsbreen"
+  ],
+  "data_version": "fix",
+  "dataset": "fold:year:2018",
+  "data": {
+    "fold": "fold:year:2018",
+    "source": {
+      "train": {
+        "file": "Mixed_norway_train.hdf5",
+        "bytes": 4378454189,
+        "mtime": "2026-11-20 23:09"
+      },
+      "val": {
+        "file": "Mixed_norway_val.hdf5",
+        "bytes": 2307212697,
+        "mtime": "2026-11-20 23:09"
+      },
+      "test": {
+        "file": "Mixed_norway_test.hdf5",
+        "bytes": 2359648511,
+        "mtime": "2026-11-20 23:09"
+      }
+    },
+    "val_fraction": 0.15,
+    "seed": 2026
+  },
+  "code_commit": "19d5633",
+  "host": "rslab-y3",
+  "python": "3.10.12",
+  "finished": "2026-11-21 05:48:04",
+  "params": {
+    "C": 200,
+    "gamma": "scale",
+    "class_weight": "balanced",
+    "scaler": true
+  },
+  "train_pixels": 42231,
+  "train_snow_fraction": 0.4648244180815041,
+  "fit_seconds": 14.214109659194946,
+  "predict_seconds": 61.181697607040405,
+  "model_file": "/mnt/ws_share/Prashant_mnt/snowline/R1_rerun_models_fix/SVM_Folds_LOYO-2018_seed0.joblib",
+  "val": {
+    "iou": 0.874966204827119,
+    "precision": 0.9012130702865678,
+    "recall": 0.9677864762639622,
+    "f1": 0.9333141072884511,
+    "tp": 524278,
+    "fp": 57469,
+    "fn": 17451,
+    "tn": 3464034
+  },
+  "test": {
+    "iou": 0.9303315049329995,
+    "precision": 0.9461420456513132,
+    "recall": 0.9823550219724048,
+    "f1": 0.9639085333845709,
+    "tp": 1010861,
+    "fp": 57542,
+    "fn": 18157,
+    "tn": 5073824
+  },
+  "audit_test": {
+    "tiles": 94,
+    "pixels": 6160384,
+    "valid_pixels": 1731289,
+    "snow_pixels": 1029018,
+    "snow_on_invalid_pixels": 2
+  },
+  "n_support_vectors": 6228
+}

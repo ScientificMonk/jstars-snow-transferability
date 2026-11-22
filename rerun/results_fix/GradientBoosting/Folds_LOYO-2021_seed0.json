@@ -1,0 +1,93 @@
+{
+  "method": "GradientBoosting",
+  "group": "Folds",
+  "scenario": "LOYO-2021",
+  "seed": 0,
+  "features": "optical",
+  "excluded_samples": [
+    "28082021_T32VMP_norway_Nigardsbreen",
+    "20210828T104619_T32VMP_norway_Nigardsbreen"
+  ],
+  "data_version": "fix",
+  "dataset": "fold:year:2021",
+  "data": {
+    "fold": "fold:year:2021",
+    "source": {
+      "train": {
+        "file": "Mixed_norway_train.hdf5",
+        "bytes": 4378454189,
+        "mtime": "2026-11-20 23:09"
+      },
+      "val": {
+        "file": "Mixed_norway_val.hdf5",
+        "bytes": 2307212697,
+        "mtime": "2026-11-20 23:09"
+      },
+      "test": {
+        "file": "Mixed_norway_test.hdf5",
+        "bytes": 2359648511,
+        "mtime": "2026-11-20 23:09"
+      }
+    },
+    "val_fraction": 0.15,
+    "seed": 2026
+  },
+  "code_commit": "19d5633",
+  "host": "rslab-y3",
+  "python": "3.10.12",
+  "finished": "2026-11-21 08:00:02",
+  "params": {
+    "ccp_alpha": 0.0,
+    "criterion": "friedman_mse",
+    "init": null,
+    "learning_rate": 0.01,
+    "loss": "log_loss",
+    "max_depth": 3,
+    "max_features": null,
+    "max_leaf_nodes": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 1,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "n_estimators": 5000,
+    "n_iter_no_change": null,
+    "random_state": 0,
+    "subsample": 1.0,
+    "tol": 0.0001,
+    "validation_fraction": 0.1,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "train_pixels": 359365,
+  "train_snow_fraction": 0.478624796516077,
+  "fit_seconds": 1777.2687058448792,
+  "predict_seconds": 30.3219153881073,
+  "model_file": "/mnt/ws_share/Prashant_mnt/snowline/R1_rerun_models_fix/GradientBoosting_Folds_LOYO-2021_seed0.joblib",
+  "val": {
+    "iou": 0.9035522520786979,
+    "precision": 0.9299178837518076,
+    "recall": 0.9695756024822326,
+    "f1": 0.9493327552127975,
+    "tp": 989640,
+    "fp": 74583,
+    "fn": 31054,
+    "tn": 5589395
+  },
+  "test": {
+    "iou": 0.7947926701552374,
+    "precision": 0.9376307802417546,
+    "recall": 0.8391571730649066,
+    "f1": 0.8856651616328399,
+    "tp": 909184,
+    "fp": 60477,
+    "fn": 174265,
+    "tn": 7703434
+  },
+  "audit_test": {
+    "tiles": 135,
+    "pixels": 8847360,
+    "valid_pixels": 2318025,
+    "snow_pixels": 1083449,
+    "snow_on_invalid_pixels": 0
+  }
+}

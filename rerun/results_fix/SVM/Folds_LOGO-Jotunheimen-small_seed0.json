@@ -1,0 +1,78 @@
+{
+  "method": "SVM",
+  "group": "Folds",
+  "scenario": "LOGO-Jotunheimen-small",
+  "seed": 0,
+  "features": "optical",
+  "excluded_samples": [
+    "28082021_T32VMP_norway_Nigardsbreen",
+    "20210828T104619_T32VMP_norway_Nigardsbreen"
+  ],
+  "data_version": "fix",
+  "dataset": "fold:glacier:Jotunheimen-small",
+  "data": {
+    "fold": "fold:glacier:Jotunheimen-small",
+    "source": {
+      "train": {
+        "file": "Mixed_norway_train.hdf5",
+        "bytes": 4378454189,
+        "mtime": "2026-11-20 23:09"
+      },
+      "val": {
+        "file": "Mixed_norway_val.hdf5",
+        "bytes": 2307212697,
+        "mtime": "2026-11-20 23:09"
+      },
+      "test": {
+        "file": "Mixed_norway_test.hdf5",
+        "bytes": 2359648511,
+        "mtime": "2026-11-20 23:09"
+      }
+    },
+    "val_fraction": 0.15,
+    "seed": 2026
+  },
+  "code_commit": "19d5633",
+  "host": "rslab-y2",
+  "python": "3.10.12",
+  "finished": "2026-11-21 07:02:02",
+  "params": {
+    "C": 200,
+    "gamma": "scale",
+    "class_weight": "balanced",
+    "scaler": true
+  },
+  "train_pixels": 41495,
+  "train_snow_fraction": 0.504856006747801,
+  "fit_seconds": 11.987604141235352,
+  "predict_seconds": 43.1210994720459,
+  "model_file": "/mnt/ws_share/Prashant_mnt/snowline/R1_rerun_models_fix/SVM_Folds_LOGO-Jotunheimen-small_seed0.joblib",
+  "val": {
+    "iou": 0.8937349584834435,
+    "precision": 0.9306012556550208,
+    "recall": 0.9575555306192136,
+    "f1": 0.9438860010264284,
+    "tp": 793600,
+    "fp": 59182,
+    "fn": 35177,
+    "tn": 4158313
+  },
+  "test": {
+    "iou": 0.6329403117630845,
+    "precision": 0.7214255794470819,
+    "recall": 0.8376728652259204,
+    "f1": 0.775215489756266,
+    "tp": 206674,
+    "fp": 79806,
+    "fn": 40050,
+    "tn": 4719742
+  },
+  "audit_test": {
+    "tiles": 77,
+    "pixels": 5046272,
+    "valid_pixels": 1085991,
+    "snow_pixels": 246724,
+    "snow_on_invalid_pixels": 0
+  },
+  "n_support_vectors": 5096
+}

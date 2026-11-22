@@ -1,0 +1,80 @@
+{
+  "method": "SNOMAP",
+  "group": "Folds",
+  "scenario": "LOGO-Austdalsbreen",
+  "seed": 0,
+  "features": "optical",
+  "excluded_samples": [
+    "28082021_T32VMP_norway_Nigardsbreen",
+    "20210828T104619_T32VMP_norway_Nigardsbreen"
+  ],
+  "data_version": "fix",
+  "dataset": "fold:glacier:Austdalsbreen",
+  "data": {
+    "fold": "fold:glacier:Austdalsbreen",
+    "source": {
+      "train": {
+        "file": "Mixed_norway_train.hdf5",
+        "bytes": 4378454189,
+        "mtime": "2026-11-20 23:09"
+      },
+      "val": {
+        "file": "Mixed_norway_val.hdf5",
+        "bytes": 2307212697,
+        "mtime": "2026-11-20 23:09"
+      },
+      "test": {
+        "file": "Mixed_norway_test.hdf5",
+        "bytes": 2359648511,
+        "mtime": "2026-11-20 23:09"
+      }
+    },
+    "val_fraction": 0.15,
+    "seed": 2026
+  },
+  "code_commit": "19d5633",
+  "host": "rslab-y2",
+  "python": "3.10.12",
+  "finished": "2026-11-21 00:12:43",
+  "params": {
+    "tau_ndsi": 0.75,
+    "tau_nir": 0.51
+  },
+  "selection": "max IoU on validation, 0.01 grid",
+  "val": {
+    "iou": 0.8717591801878736,
+    "precision": 0.9142777816339279,
+    "recall": 0.9493554049498389,
+    "f1": 0.9314864747722224,
+    "tp": 408332,
+    "fp": 38285,
+    "fn": 21783,
+    "tn": 3856976
+  },
+  "test": {
+    "iou": 0.9107558216748058,
+    "precision": 0.9600956009560095,
+    "recall": 0.9465876599688443,
+    "f1": 0.953293781804642,
+    "tp": 480043,
+    "fp": 19952,
+    "fn": 27087,
+    "tn": 2618646
+  },
+  "grid_check": 0.0,
+  "val_iou_grid": null,
+  "audit_val": {
+    "tiles": 66,
+    "pixels": 4325376,
+    "valid_pixels": 974095,
+    "snow_pixels": 430115,
+    "snow_on_invalid_pixels": 7
+  },
+  "audit_test": {
+    "tiles": 48,
+    "pixels": 3145728,
+    "valid_pixels": 780772,
+    "snow_pixels": 507130,
+    "snow_on_invalid_pixels": 0
+  }
+}

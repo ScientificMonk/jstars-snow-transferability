@@ -1,0 +1,107 @@
+{
+  "method": "RandomForest+DEMSLP",
+  "group": "All-Year",
+  "scenario": "mixed",
+  "seed": 0,
+  "features": "demslope",
+  "excluded_samples": [
+    "28082021_T32VMP_norway_Nigardsbreen",
+    "20210828T104619_T32VMP_norway_Nigardsbreen"
+  ],
+  "data_version": "fix",
+  "dataset": "annual_mixed",
+  "data": {
+    "train": [
+      {
+        "file": "annual_mixed_train.hdf5",
+        "bytes": 7183911016,
+        "mtime": "2026-11-20 23:09"
+      },
+      {
+        "file": "annual_mixed_topo_train.hdf5",
+        "bytes": 74794097,
+        "mtime": "2026-11-17 23:35"
+      }
+    ],
+    "val": [
+      {
+        "file": "annual_mixed_val.hdf5",
+        "bytes": 2307212697,
+        "mtime": "2026-11-20 23:09"
+      },
+      {
+        "file": "annual_mixed_topo_val.hdf5",
+        "bytes": 24421357,
+        "mtime": "2026-11-17 23:29"
+      }
+    ],
+    "test": [
+      {
+        "file": "annual_mixed_test.hdf5",
+        "bytes": 2359648511,
+        "mtime": "2026-11-20 23:09"
+      },
+      {
+        "file": "annual_mixed_topo_test.hdf5",
+        "bytes": 24748934,
+        "mtime": "2026-11-17 23:29"
+      }
+    ]
+  },
+  "code_commit": "19d5633",
+  "host": "rslab-y2",
+  "python": "3.10.12",
+  "finished": "2026-11-21 02:55:51",
+  "params": {
+    "bootstrap": true,
+    "ccp_alpha": 0.0,
+    "class_weight": null,
+    "criterion": "gini",
+    "max_depth": null,
+    "max_features": "sqrt",
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 1,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "n_estimators": 100,
+    "n_jobs": 8,
+    "oob_score": false,
+    "random_state": 0,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "train_pixels": 445972,
+  "train_snow_fraction": 0.6514243046648669,
+  "fit_seconds": 10.093143939971924,
+  "predict_seconds": 9.044942855834961,
+  "model_file": "/mnt/ws_share/Prashant_mnt/snowline/R1_rerun_models_fix/RandomForest+DEMSLP_All-Year_mixed_seed0.joblib",
+  "val": {
+    "iou": 0.908102436369018,
+    "precision": 0.950149649104195,
+    "recall": 0.9535328518333707,
+    "f1": 0.9518382441742194,
+    "tp": 1773327,
+    "fp": 93039,
+    "fn": 86417,
+    "tn": 9581553
+  },
+  "test": {
+    "iou": 0.9016032753132354,
+    "precision": 0.9322449788489022,
+    "recall": 0.9648264210468446,
+    "f1": 0.9482559133315773,
+    "tp": 1825166,
+    "fp": 132652,
+    "fn": 66538,
+    "tn": 9772124
+  },
+  "audit_test": {
+    "tiles": 180,
+    "pixels": 11796480,
+    "valid_pixels": 3232371,
+    "snow_pixels": 1891704,
+    "snow_on_invalid_pixels": 2
+  }
+}

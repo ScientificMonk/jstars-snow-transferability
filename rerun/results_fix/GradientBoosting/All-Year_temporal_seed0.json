@@ -1,0 +1,88 @@
+{
+  "method": "GradientBoosting",
+  "group": "All-Year",
+  "scenario": "temporal",
+  "seed": 0,
+  "features": "optical",
+  "excluded_samples": [
+    "28082021_T32VMP_norway_Nigardsbreen",
+    "20210828T104619_T32VMP_norway_Nigardsbreen"
+  ],
+  "data_version": "fix",
+  "dataset": "annual_temporal",
+  "data": {
+    "train": {
+      "file": "annual_temporal_train.hdf5",
+      "bytes": 155984428,
+      "mtime": "2026-11-20 23:09"
+    },
+    "val": {
+      "file": "annual_temporal_val.hdf5",
+      "bytes": 59819925,
+      "mtime": "2026-11-20 23:09"
+    },
+    "test": {
+      "file": "annual_temporal_test.hdf5",
+      "bytes": 103553200,
+      "mtime": "2026-11-20 23:09"
+    }
+  },
+  "code_commit": "19d5633",
+  "host": "rslab-y1",
+  "python": "3.10.12",
+  "finished": "2026-11-21 01:02:24",
+  "params": {
+    "ccp_alpha": 0.0,
+    "criterion": "friedman_mse",
+    "init": null,
+    "learning_rate": 0.01,
+    "loss": "log_loss",
+    "max_depth": 3,
+    "max_features": null,
+    "max_leaf_nodes": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 1,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "n_estimators": 5000,
+    "n_iter_no_change": null,
+    "random_state": 0,
+    "subsample": 1.0,
+    "tol": 0.0001,
+    "validation_fraction": 0.1,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "train_pixels": 524970,
+  "train_snow_fraction": 0.721220260205345,
+  "fit_seconds": 3542.3656511306763,
+  "predict_seconds": 67.34603023529053,
+  "model_file": "/mnt/ws_share/Prashant_mnt/snowline/R1_rerun_models_fix/GradientBoosting_All-Year_temporal_seed0.joblib",
+  "val": {
+    "iou": 0.9517084054238217,
+    "precision": 0.9748188205753572,
+    "recall": 0.9756950878705196,
+    "f1": 0.9752567573916395,
+    "tp": 3248689,
+    "fp": 83919,
+    "fn": 80926,
+    "tn": 15687504
+  },
+  "test": {
+    "iou": 0.9348623252463739,
+    "precision": 0.9556765290659253,
+    "recall": 0.9772333308696445,
+    "f1": 0.9663347237146024,
+    "tp": 5368058,
+    "fp": 248966,
+    "fn": 125060,
+    "tn": 30716515
+  },
+  "audit_test": {
+    "tiles": 581,
+    "pixels": 36458599,
+    "valid_pixels": 7169221,
+    "snow_pixels": 5493118,
+    "snow_on_invalid_pixels": 0
+  }
+}

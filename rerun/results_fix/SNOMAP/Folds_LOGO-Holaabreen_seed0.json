@@ -1,0 +1,80 @@
+{
+  "method": "SNOMAP",
+  "group": "Folds",
+  "scenario": "LOGO-Holaabreen",
+  "seed": 0,
+  "features": "optical",
+  "excluded_samples": [
+    "28082021_T32VMP_norway_Nigardsbreen",
+    "20210828T104619_T32VMP_norway_Nigardsbreen"
+  ],
+  "data_version": "fix",
+  "dataset": "fold:glacier:Holaabreen",
+  "data": {
+    "fold": "fold:glacier:Holaabreen",
+    "source": {
+      "train": {
+        "file": "Mixed_norway_train.hdf5",
+        "bytes": 4378454189,
+        "mtime": "2026-11-20 23:09"
+      },
+      "val": {
+        "file": "Mixed_norway_val.hdf5",
+        "bytes": 2307212697,
+        "mtime": "2026-11-20 23:09"
+      },
+      "test": {
+        "file": "Mixed_norway_test.hdf5",
+        "bytes": 2359648511,
+        "mtime": "2026-11-20 23:09"
+      }
+    },
+    "val_fraction": 0.15,
+    "seed": 2026
+  },
+  "code_commit": "19d5633",
+  "host": "rslab-y2",
+  "python": "3.10.12",
+  "finished": "2026-11-21 00:12:43",
+  "params": {
+    "tau_ndsi": 0.75,
+    "tau_nir": 0.51
+  },
+  "selection": "max IoU on validation, 0.01 grid",
+  "val": {
+    "iou": 0.8746670566563776,
+    "precision": 0.9091245741970486,
+    "recall": 0.9584668458483468,
+    "f1": 0.9331438919254473,
+    "tp": 1124388,
+    "fp": 112393,
+    "fn": 48723,
+    "tn": 8675968
+  },
+  "test": {
+    "iou": 0.7308129727137974,
+    "precision": 0.750981658680206,
+    "recall": 0.9645538945954915,
+    "f1": 0.8444736482046725,
+    "tp": 249968,
+    "fp": 82887,
+    "fn": 9186,
+    "tn": 4376551
+  },
+  "grid_check": 0.0,
+  "val_iou_grid": null,
+  "audit_val": {
+    "tiles": 152,
+    "pixels": 9961472,
+    "valid_pixels": 2236731,
+    "snow_pixels": 1173111,
+    "snow_on_invalid_pixels": 7
+  },
+  "audit_test": {
+    "tiles": 72,
+    "pixels": 4718592,
+    "valid_pixels": 1322344,
+    "snow_pixels": 259154,
+    "snow_on_invalid_pixels": 0
+  }
+}

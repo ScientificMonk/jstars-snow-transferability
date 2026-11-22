@@ -1,0 +1,19 @@
+# Nigardsbreen (NVE glacier ID 2297), glaciological surface mass balance, official NVE values (m w.e.)
+# Source: NVE Climate indicator products, https://glacier.nve.no/Glacier/viewer/CI/en/nve/ClimateIndicatorInfo/2297?name=Nigardsbreen
+#   (tab "Mass balance"; "The data presented here are official values from NVE"), read 2026-11-21.
+# NVE notes that the Nigardsbreen series has been calibrated with geodetic observations for parts of the record
+#   (Andreassen et al., 2016). ELA is not given on this page (published in NVE's annual "Glaciological
+#   investigations in Norway" reports).
+year,winter_balance_mwe,summer_balance_mwe,annual_balance_mwe
+2014,2.54,-3.29,-0.75
+2015,2.78,-1.48,1.30
+2016,2.59,-2.51,0.08
+2017,1.95,-1.72,0.23
+2018,2.21,-3.41,-1.20
+2019,1.86,-2.49,-0.62
+2020,3.24,-1.99,1.25
+2021,1.93,-2.49,-0.57
+2022,2.57,-1.83,0.74
+2023,2.21,-2.65,-0.44
+2024,2.06,-2.64,-0.58
+2025,2.30,-2.23,0.06

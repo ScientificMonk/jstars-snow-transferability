@@ -1,0 +1,56 @@
+# Absolute paths to EXISTING data + saved model artifacts.
+# The repo references these in place — it never copies the ~1 TB of HDF5 / weights.
+# Edit only this file to re-point the pipeline at a different machine/mount.
+
+roots:
+  snowline:   /mnt/ws_share/Prashant_mnt/snowline
+  so1:        /mnt/ws_share/Prashant_mnt/snowline/SO1_Paper1_ExtraExperiment
+  glaciermapping: /mnt/ws_share/Prashant_mnt/glaciermapping_v2.0.0
+  kmeans_pkg: /mnt/ws_share/Prashant_mnt/snowline/Snow_kmeans_dual_grouping_project
+
+# 6-scenario HDF5 datasets (optical, 6-band). Mapping CONFIRMED in Phase 1 by
+# snow-fraction check against paper Fig 2 (end-of-summer ~50%, all-year 70-80%).
+# {train,val,test} share the stem; loaders append the split suffix.
+data:
+  optical_root: /mnt/ws_share/Prashant_mnt/snowline/newdata_09072024/data_Norway
+  # feature variants (Fig 5): DEM (7ch) and DEM+slope (8ch)
+  dem_root:     /mnt/ws_share/Prashant_mnt/snowline/newdata_09072024/data_alps_sval_combined
+
+scenarios:
+  end_of_summer:
+    spatial:  Spatial_norway     # 512x512x6
+    temporal: Temporal_norway    # 512x512x7 (has temporal channel)
+    mixed:    Mixed_norway       # 512x512x7
+  all_year:
+    spatial:  annual_spatial     # 256x256x6, float32
+    temporal: annual_temporal
+    mixed:    annual_mixed
+
+# feature-variant stems for the topography experiment (Fig 5), all-year Norway
+feature_variants:
+  optical:        { root: data_Norway,           prefix: "",      channels: 6 }
+  optical_dem:    { root: data_alps_sval_combined, prefix: b7_norway_DEM_,   channels: 7 }
+  optical_demslp: { root: data_alps_sval_combined, prefix: b8_norway_DEMSLP_, channels: 8 }
+
+# Canonical saved-model / result locations (source of truth for reuse).
+# NOTE: paper U-Net = filters=16 / BCE runs (annual_only*), NOT norway_dN (filters=64/Hinge).
+artifacts:
+  thresholds:  # NIR + SNOMAP, unified run with ALL 6 scenarios
+    root: SO1_Paper1_ExtraExperiment/again_experiments_24112025/snow_threshold_results
+  kmeans:
+    sweep: SO1_Paper1_ExtraExperiment/kmeans_grouping_sweep_all_data10112025
+    pkg_results: Snow_kmeans_dual_grouping_project/results
+  classical:   # SVM_RBF / RandomForest / GradientBoosting
+    models: SO1_Paper1_ExtraExperiment/svc_rf_xgb/oth/model_save_1100
+    reports: SO1_Paper1_ExtraExperiment/svc_rf_xgb/oth/reports_matrix_1100
+    two_stage: SO1_Paper1_ExtraExperiment/svc_rf_xgb/two_stage_notebook
+  unet:
+    # candidate canonical U-Net runs (filters=16, BCE) — Phase 1 picks per-scenario
+    annual_only:   SO1_Paper1_ExtraExperiment/SnowNN/annual_only
+    annual_16xxx:  SO1_Paper1_ExtraExperiment/SnowNN/annual_only_16_32_64_128
+    updated:       SO1_Paper1_ExtraExperiment/SnowNN/snowNewDataUpdated
+  operational:  # Figs 6-9 time series predictions
+    preds: SO1_Paper1_ExtraExperiment/snow_predictionResult_scaledImage_GlacierWise_RGI_Norway
+
+# band order in the 6-band optical stacks (Sentinel-2)
+bands: [B2, B3, B4, B8, B11, B12]   # blue, green, red, NIR, SWIR1, SWIR2

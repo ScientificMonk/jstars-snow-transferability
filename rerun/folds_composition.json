@@ -1,0 +1,708 @@
+{
+ "LOGO-Nigardsbreen": {
+  "train": {
+   "tiles": 468,
+   "samples": 70,
+   "glaciers": [
+    "Austdalsbreen",
+    "Austerdalsbreen",
+    "Holaabreen",
+    "Jotunheimen-small",
+    "Tunsbergdalsbreen"
+   ],
+   "years": [
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "valid_px": 7173175,
+   "snow_frac": 0.454
+  },
+  "val": {
+   "tiles": 42,
+   "samples": 12,
+   "glaciers": [
+    "Austdalsbreen",
+    "Austerdalsbreen",
+    "Holaabreen",
+    "Jotunheimen-small"
+   ],
+   "years": [
+    "2017",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "valid_px": 680054,
+   "snow_frac": 0.504
+  },
+  "test": {
+   "tiles": 180,
+   "samples": 9,
+   "glaciers": [
+    "Nigardsbreen"
+   ],
+   "years": [
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "valid_px": 4483789,
+   "snow_frac": 0.701
+  }
+ },
+ "LOGO-Tunsbergdalsbreen": {
+  "train": {
+   "tiles": 389,
+   "samples": 70,
+   "glaciers": [
+    "Austdalsbreen",
+    "Austerdalsbreen",
+    "Holaabreen",
+    "Jotunheimen-small",
+    "Nigardsbreen"
+   ],
+   "years": [
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "valid_px": 8178838,
+   "snow_frac": 0.577
+  },
+  "val": {
+   "tiles": 42,
+   "samples": 12,
+   "glaciers": [
+    "Austdalsbreen",
+    "Austerdalsbreen",
+    "Holaabreen",
+    "Jotunheimen-small"
+   ],
+   "years": [
+    "2017",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "valid_px": 680054,
+   "snow_frac": 0.504
+  },
+  "test": {
+   "tiles": 259,
+   "samples": 9,
+   "glaciers": [
+    "Tunsbergdalsbreen"
+   ],
+   "years": [
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "valid_px": 3478126,
+   "snow_frac": 0.483
+  }
+ },
+ "LOGO-Austerdalsbreen": {
+  "train": {
+   "tiles": 551,
+   "samples": 72,
+   "glaciers": [
+    "Austdalsbreen",
+    "Holaabreen",
+    "Jotunheimen-small",
+    "Nigardsbreen",
+    "Tunsbergdalsbreen"
+   ],
+   "years": [
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "valid_px": 9727970,
+   "snow_frac": 0.529
+  },
+  "val": {
+   "tiles": 85,
+   "samples": 13,
+   "glaciers": [
+    "Austdalsbreen",
+    "Holaabreen",
+    "Jotunheimen-small",
+    "Nigardsbreen",
+    "Tunsbergdalsbreen"
+   ],
+   "years": [
+    "2017",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "valid_px": 1423052,
+   "snow_frac": 0.486
+  },
+  "test": {
+   "tiles": 54,
+   "samples": 6,
+   "glaciers": [
+    "Austerdalsbreen"
+   ],
+   "years": [
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "valid_px": 1185996,
+   "snow_frac": 0.762
+  }
+ },
+ "LOGO-Austdalsbreen": {
+  "train": {
+   "tiles": 576,
+   "samples": 71,
+   "glaciers": [
+    "Austerdalsbreen",
+    "Holaabreen",
+    "Jotunheimen-small",
+    "Nigardsbreen",
+    "Tunsbergdalsbreen"
+   ],
+   "years": [
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "valid_px": 10582151,
+   "snow_frac": 0.548
+  },
+  "val": {
+   "tiles": 66,
+   "samples": 12,
+   "glaciers": [
+    "Austerdalsbreen",
+    "Holaabreen",
+    "Jotunheimen-small",
+    "Tunsbergdalsbreen"
+   ],
+   "years": [
+    "2017",
+    "2019",
+    "2020",
+    "2021"
+   ],
+   "valid_px": 974095,
+   "snow_frac": 0.442
+  },
+  "test": {
+   "tiles": 48,
+   "samples": 8,
+   "glaciers": [
+    "Austdalsbreen"
+   ],
+   "years": [
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "valid_px": 780772,
+   "snow_frac": 0.65
+  }
+ },
+ "LOGO-Holaabreen": {
+  "train": {
+   "tiles": 466,
+   "samples": 57,
+   "glaciers": [
+    "Austdalsbreen",
+    "Austerdalsbreen",
+    "Jotunheimen-small",
+    "Nigardsbreen",
+    "Tunsbergdalsbreen"
+   ],
+   "years": [
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "valid_px": 8777943,
+   "snow_frac": 0.605
+  },
+  "val": {
+   "tiles": 152,
+   "samples": 10,
+   "glaciers": [
+    "Austerdalsbreen",
+    "Jotunheimen-small",
+    "Nigardsbreen",
+    "Tunsbergdalsbreen"
+   ],
+   "years": [
+    "2017",
+    "2019",
+    "2020"
+   ],
+   "valid_px": 2236731,
+   "snow_frac": 0.524
+  },
+  "test": {
+   "tiles": 72,
+   "samples": 24,
+   "glaciers": [
+    "Holaabreen"
+   ],
+   "years": [
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "valid_px": 1322344,
+   "snow_frac": 0.196
+  }
+ },
+ "LOGO-Jotunheimen-small": {
+  "train": {
+   "tiles": 536,
+   "samples": 48,
+   "glaciers": [
+    "Austdalsbreen",
+    "Austerdalsbreen",
+    "Holaabreen",
+    "Nigardsbreen",
+    "Tunsbergdalsbreen"
+   ],
+   "years": [
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "valid_px": 9873742,
+   "snow_frac": 0.574
+  },
+  "val": {
+   "tiles": 77,
+   "samples": 8,
+   "glaciers": [
+    "Austdalsbreen",
+    "Austerdalsbreen",
+    "Holaabreen",
+    "Nigardsbreen",
+    "Tunsbergdalsbreen"
+   ],
+   "years": [
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021"
+   ],
+   "valid_px": 1377285,
+   "snow_frac": 0.602
+  },
+  "test": {
+   "tiles": 77,
+   "samples": 35,
+   "glaciers": [
+    "Jotunheimen-small"
+   ],
+   "years": [
+    "2017",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "valid_px": 1085991,
+   "snow_frac": 0.227
+  }
+ },
+ "LOYO-2017": {
+  "train": {
+   "tiles": 542,
+   "samples": 66,
+   "glaciers": [
+    "Austdalsbreen",
+    "Austerdalsbreen",
+    "Holaabreen",
+    "Jotunheimen-small",
+    "Nigardsbreen",
+    "Tunsbergdalsbreen"
+   ],
+   "years": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "valid_px": 9700552,
+   "snow_frac": 0.531
+  },
+  "val": {
+   "tiles": 41,
+   "samples": 12,
+   "glaciers": [
+    "Austdalsbreen",
+    "Holaabreen",
+    "Jotunheimen-small",
+    "Nigardsbreen"
+   ],
+   "years": [
+    "2018",
+    "2019",
+    "2020",
+    "2021"
+   ],
+   "valid_px": 723120,
+   "snow_frac": 0.469
+  },
+  "test": {
+   "tiles": 107,
+   "samples": 13,
+   "glaciers": [
+    "Austdalsbreen",
+    "Austerdalsbreen",
+    "Holaabreen",
+    "Jotunheimen-small",
+    "Nigardsbreen",
+    "Tunsbergdalsbreen"
+   ],
+   "years": [
+    "2017"
+   ],
+   "valid_px": 1913346,
+   "snow_frac": 0.652
+  }
+ },
+ "LOYO-2018": {
+  "train": {
+   "tiles": 534,
+   "samples": 71,
+   "glaciers": [
+    "Austdalsbreen",
+    "Austerdalsbreen",
+    "Holaabreen",
+    "Jotunheimen-small",
+    "Nigardsbreen",
+    "Tunsbergdalsbreen"
+   ],
+   "years": [
+    "2017",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "valid_px": 9398439,
+   "snow_frac": 0.55
+  },
+  "val": {
+   "tiles": 62,
+   "samples": 13,
+   "glaciers": [
+    "Austdalsbreen",
+    "Holaabreen",
+    "Jotunheimen-small",
+    "Nigardsbreen",
+    "Tunsbergdalsbreen"
+   ],
+   "years": [
+    "2017",
+    "2019",
+    "2020",
+    "2021"
+   ],
+   "valid_px": 1207290,
+   "snow_frac": 0.449
+  },
+  "test": {
+   "tiles": 94,
+   "samples": 7,
+   "glaciers": [
+    "Austdalsbreen",
+    "Austerdalsbreen",
+    "Holaabreen",
+    "Nigardsbreen",
+    "Tunsbergdalsbreen"
+   ],
+   "years": [
+    "2018"
+   ],
+   "valid_px": 1731289,
+   "snow_frac": 0.594
+  }
+ },
+ "LOYO-2019": {
+  "train": {
+   "tiles": 443,
+   "samples": 60,
+   "glaciers": [
+    "Austdalsbreen",
+    "Austerdalsbreen",
+    "Holaabreen",
+    "Jotunheimen-small",
+    "Nigardsbreen",
+    "Tunsbergdalsbreen"
+   ],
+   "years": [
+    "2017",
+    "2018",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "valid_px": 7837287,
+   "snow_frac": 0.582
+  },
+  "val": {
+   "tiles": 106,
+   "samples": 10,
+   "glaciers": [
+    "Austdalsbreen",
+    "Austerdalsbreen",
+    "Holaabreen",
+    "Jotunheimen-small",
+    "Nigardsbreen",
+    "Tunsbergdalsbreen"
+   ],
+   "years": [
+    "2017",
+    "2018",
+    "2020",
+    "2021"
+   ],
+   "valid_px": 1945638,
+   "snow_frac": 0.583
+  },
+  "test": {
+   "tiles": 141,
+   "samples": 21,
+   "glaciers": [
+    "Austdalsbreen",
+    "Austerdalsbreen",
+    "Holaabreen",
+    "Jotunheimen-small",
+    "Nigardsbreen",
+    "Tunsbergdalsbreen"
+   ],
+   "years": [
+    "2019"
+   ],
+   "valid_px": 2554093,
+   "snow_frac": 0.409
+  }
+ },
+ "LOYO-2020": {
+  "train": {
+   "tiles": 493,
+   "samples": 67,
+   "glaciers": [
+    "Austdalsbreen",
+    "Austerdalsbreen",
+    "Holaabreen",
+    "Jotunheimen-small",
+    "Nigardsbreen",
+    "Tunsbergdalsbreen"
+   ],
+   "years": [
+    "2017",
+    "2018",
+    "2019",
+    "2021",
+    "2022"
+   ],
+   "valid_px": 8417088,
+   "snow_frac": 0.491
+  },
+  "val": {
+   "tiles": 91,
+   "samples": 12,
+   "glaciers": [
+    "Austdalsbreen",
+    "Holaabreen",
+    "Jotunheimen-small",
+    "Nigardsbreen"
+   ],
+   "years": [
+    "2017",
+    "2018",
+    "2019",
+    "2021",
+    "2022"
+   ],
+   "valid_px": 2013033,
+   "snow_frac": 0.643
+  },
+  "test": {
+   "tiles": 106,
+   "samples": 12,
+   "glaciers": [
+    "Austdalsbreen",
+    "Austerdalsbreen",
+    "Holaabreen",
+    "Jotunheimen-small",
+    "Nigardsbreen",
+    "Tunsbergdalsbreen"
+   ],
+   "years": [
+    "2020"
+   ],
+   "valid_px": 1906897,
+   "snow_frac": 0.69
+  }
+ },
+ "LOYO-2021": {
+  "train": {
+   "tiles": 453,
+   "samples": 56,
+   "glaciers": [
+    "Austdalsbreen",
+    "Austerdalsbreen",
+    "Holaabreen",
+    "Jotunheimen-small",
+    "Nigardsbreen",
+    "Tunsbergdalsbreen"
+   ],
+   "years": [
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2022"
+   ],
+   "valid_px": 8222783,
+   "snow_frac": 0.564
+  },
+  "val": {
+   "tiles": 102,
+   "samples": 10,
+   "glaciers": [
+    "Austdalsbreen",
+    "Holaabreen",
+    "Jotunheimen-small",
+    "Nigardsbreen",
+    "Tunsbergdalsbreen"
+   ],
+   "years": [
+    "2017",
+    "2019",
+    "2020",
+    "2022"
+   ],
+   "valid_px": 1796210,
+   "snow_frac": 0.568
+  },
+  "test": {
+   "tiles": 135,
+   "samples": 25,
+   "glaciers": [
+    "Austdalsbreen",
+    "Austerdalsbreen",
+    "Holaabreen",
+    "Jotunheimen-small",
+    "Nigardsbreen",
+    "Tunsbergdalsbreen"
+   ],
+   "years": [
+    "2021"
+   ],
+   "valid_px": 2318025,
+   "snow_frac": 0.467
+  }
+ },
+ "LOYO-2022": {
+  "train": {
+   "tiles": 495,
+   "samples": 66,
+   "glaciers": [
+    "Austdalsbreen",
+    "Austerdalsbreen",
+    "Holaabreen",
+    "Jotunheimen-small",
+    "Nigardsbreen",
+    "Tunsbergdalsbreen"
+   ],
+   "years": [
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021"
+   ],
+   "valid_px": 8479595,
+   "snow_frac": 0.522
+  },
+  "val": {
+   "tiles": 88,
+   "samples": 12,
+   "glaciers": [
+    "Austdalsbreen",
+    "Austerdalsbreen",
+    "Holaabreen",
+    "Jotunheimen-small",
+    "Nigardsbreen"
+   ],
+   "years": [
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021"
+   ],
+   "valid_px": 1944055,
+   "snow_frac": 0.664
+  },
+  "test": {
+   "tiles": 107,
+   "samples": 13,
+   "glaciers": [
+    "Austdalsbreen",
+    "Austerdalsbreen",
+    "Holaabreen",
+    "Jotunheimen-small",
+    "Nigardsbreen",
+    "Tunsbergdalsbreen"
+   ],
+   "years": [
+    "2022"
+   ],
+   "valid_px": 1913368,
+   "snow_frac": 0.533
+  }
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "n_years": 12,
+ "sla_theil_sen_per_yr": [
+  9.373,
+  3.429,
+  22.722
+ ],
+ "sla_mann_kendall": {
+  "tau": 0.515,
+  "p": 0.021
+ },
+ "sla_vs_bn": {
+  "n": 11,
+  "pearson_r": -0.736,
+  "p": 0.0098,
+  "spearman_rho": -0.745,
+  "p_s": 0.0085
+ },
+ "sla_on_bn": {
+  "slope_m_per_mwe": -57.8,
+  "intercept_m": 1588.1,
+  "sla_at_bn0_m": 1588.1,
+  "r2": 0.542
+ },
+ "snow_frac_theil_sen_per_yr": [
+  -0.017,
+  -0.031,
+  -0.006
+ ],
+ "snow_frac_mann_kendall": {
+  "tau": -0.515,
+  "p": 0.021
+ },
+ "snow_frac_vs_bn": {
+  "n": 11,
+  "pearson_r": 0.676,
+  "p": 0.0223,
+  "spearman_rho": 0.745,
+  "p_s": 0.0085
+ }
+}

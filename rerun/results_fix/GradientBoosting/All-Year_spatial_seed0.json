@@ -1,0 +1,88 @@
+{
+  "method": "GradientBoosting",
+  "group": "All-Year",
+  "scenario": "spatial",
+  "seed": 0,
+  "features": "optical",
+  "excluded_samples": [
+    "28082021_T32VMP_norway_Nigardsbreen",
+    "20210828T104619_T32VMP_norway_Nigardsbreen"
+  ],
+  "data_version": "fix",
+  "dataset": "annual_spatial",
+  "data": {
+    "train": {
+      "file": "annual_spatial_train.hdf5",
+      "bytes": 154265326,
+      "mtime": "2026-11-20 23:09"
+    },
+    "val": {
+      "file": "annual_spatial_val.hdf5",
+      "bytes": 29921414,
+      "mtime": "2026-11-20 23:09"
+    },
+    "test": {
+      "file": "annual_spatial_test.hdf5",
+      "bytes": 134999717,
+      "mtime": "2026-11-20 23:09"
+    }
+  },
+  "code_commit": "19d5633",
+  "host": "rslab-y1",
+  "python": "3.10.12",
+  "finished": "2026-11-21 01:04:37",
+  "params": {
+    "ccp_alpha": 0.0,
+    "criterion": "friedman_mse",
+    "init": null,
+    "learning_rate": 0.01,
+    "loss": "log_loss",
+    "max_depth": 3,
+    "max_features": null,
+    "max_leaf_nodes": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 1,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "n_estimators": 5000,
+    "n_iter_no_change": null,
+    "random_state": 0,
+    "subsample": 1.0,
+    "tol": 0.0001,
+    "validation_fraction": 0.1,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "train_pixels": 502166,
+  "train_snow_fraction": 0.7118203940529626,
+  "fit_seconds": 3677.9738788604736,
+  "predict_seconds": 74.25322151184082,
+  "model_file": "/mnt/ws_share/Prashant_mnt/snowline/R1_rerun_models_fix/GradientBoosting_All-Year_spatial_seed0.joblib",
+  "val": {
+    "iou": 0.9387739690930176,
+    "precision": 0.9479327083460986,
+    "recall": 0.9898129072526698,
+    "f1": 0.9684202326403089,
+    "tp": 1392352,
+    "fp": 76478,
+    "fn": 14330,
+    "tn": 11099752
+  },
+  "test": {
+    "iou": 0.9429960266766109,
+    "precision": 0.9477749978159923,
+    "recall": 0.9946813273401264,
+    "f1": 0.9706618168330012,
+    "tp": 7887248,
+    "fp": 434609,
+    "fn": 42174,
+    "tn": 22975489
+  },
+  "audit_test": {
+    "tiles": 488,
+    "pixels": 31339520,
+    "valid_pixels": 10000032,
+    "snow_pixels": 7929422,
+    "snow_on_invalid_pixels": 0
+  }
+}

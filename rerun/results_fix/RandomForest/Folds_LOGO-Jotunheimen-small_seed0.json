@@ -1,0 +1,91 @@
+{
+  "method": "RandomForest",
+  "group": "Folds",
+  "scenario": "LOGO-Jotunheimen-small",
+  "seed": 0,
+  "features": "optical",
+  "excluded_samples": [
+    "28082021_T32VMP_norway_Nigardsbreen",
+    "20210828T104619_T32VMP_norway_Nigardsbreen"
+  ],
+  "data_version": "fix",
+  "dataset": "fold:glacier:Jotunheimen-small",
+  "data": {
+    "fold": "fold:glacier:Jotunheimen-small",
+    "source": {
+      "train": {
+        "file": "Mixed_norway_train.hdf5",
+        "bytes": 4378454189,
+        "mtime": "2026-11-20 23:09"
+      },
+      "val": {
+        "file": "Mixed_norway_val.hdf5",
+        "bytes": 2307212697,
+        "mtime": "2026-11-20 23:09"
+      },
+      "test": {
+        "file": "Mixed_norway_test.hdf5",
+        "bytes": 2359648511,
+        "mtime": "2026-11-20 23:09"
+      }
+    },
+    "val_fraction": 0.15,
+    "seed": 2026
+  },
+  "code_commit": "19d5633",
+  "host": "rslab-y2",
+  "python": "3.10.12",
+  "finished": "2026-11-21 07:01:07",
+  "params": {
+    "bootstrap": true,
+    "ccp_alpha": 0.0,
+    "class_weight": null,
+    "criterion": "gini",
+    "max_depth": null,
+    "max_features": "sqrt",
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 1,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "n_estimators": 100,
+    "n_jobs": 8,
+    "oob_score": false,
+    "random_state": 0,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "train_pixels": 414953,
+  "train_snow_fraction": 0.5048668162418395,
+  "fit_seconds": 8.00734257698059,
+  "predict_seconds": 4.175295829772949,
+  "model_file": "/mnt/ws_share/Prashant_mnt/snowline/R1_rerun_models_fix/RandomForest_Folds_LOGO-Jotunheimen-small_seed0.joblib",
+  "val": {
+    "iou": 0.8919290224876418,
+    "precision": 0.9441658328483676,
+    "recall": 0.9415934563821149,
+    "f1": 0.942877890117538,
+    "tp": 780371,
+    "fp": 46148,
+    "fn": 48406,
+    "tn": 4171347
+  },
+  "test": {
+    "iou": 0.6179061155039536,
+    "precision": 0.7774829877713456,
+    "recall": 0.7506566041406592,
+    "f1": 0.7638343283120419,
+    "tp": 185205,
+    "fp": 53006,
+    "fn": 61519,
+    "tn": 4746542
+  },
+  "audit_test": {
+    "tiles": 77,
+    "pixels": 5046272,
+    "valid_pixels": 1085991,
+    "snow_pixels": 246724,
+    "snow_on_invalid_pixels": 0
+  }
+}

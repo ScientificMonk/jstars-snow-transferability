@@ -1,0 +1,86 @@
+{
+  "method": "RandomForest",
+  "group": "All-Year",
+  "scenario": "spatial",
+  "seed": 0,
+  "features": "optical",
+  "excluded_samples": [
+    "28082021_T32VMP_norway_Nigardsbreen",
+    "20210828T104619_T32VMP_norway_Nigardsbreen"
+  ],
+  "data_version": "fix",
+  "dataset": "annual_spatial",
+  "data": {
+    "train": {
+      "file": "annual_spatial_train.hdf5",
+      "bytes": 154265326,
+      "mtime": "2026-11-20 23:09"
+    },
+    "val": {
+      "file": "annual_spatial_val.hdf5",
+      "bytes": 29921414,
+      "mtime": "2026-11-20 23:09"
+    },
+    "test": {
+      "file": "annual_spatial_test.hdf5",
+      "bytes": 134999717,
+      "mtime": "2026-11-20 23:09"
+    }
+  },
+  "code_commit": "19d5633",
+  "host": "rslab-y1",
+  "python": "3.10.12",
+  "finished": "2026-11-20 23:57:30",
+  "params": {
+    "bootstrap": true,
+    "ccp_alpha": 0.0,
+    "class_weight": null,
+    "criterion": "gini",
+    "max_depth": null,
+    "max_features": "sqrt",
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 1,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "n_estimators": 100,
+    "n_jobs": 5,
+    "oob_score": false,
+    "random_state": 0,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "train_pixels": 502166,
+  "train_snow_fraction": 0.7118203940529626,
+  "fit_seconds": 15.097619771957397,
+  "predict_seconds": 19.844977378845215,
+  "model_file": "/mnt/ws_share/Prashant_mnt/snowline/R1_rerun_models_fix/RandomForest_All-Year_spatial_seed0.joblib",
+  "val": {
+    "iou": 0.9400324569059568,
+    "precision": 0.9583744643696316,
+    "recall": 0.9800466629984602,
+    "f1": 0.9690894124577267,
+    "tp": 1378614,
+    "fp": 59878,
+    "fn": 28068,
+    "tn": 11116352
+  },
+  "test": {
+    "iou": 0.9443233237597942,
+    "precision": 0.9520889103329875,
+    "recall": 0.9914367024481734,
+    "f1": 0.9713644970670094,
+    "tp": 7861520,
+    "fp": 395608,
+    "fn": 67902,
+    "tn": 23014490
+  },
+  "audit_test": {
+    "tiles": 488,
+    "pixels": 31339520,
+    "valid_pixels": 10000032,
+    "snow_pixels": 7929422,
+    "snow_on_invalid_pixels": 0
+  }
+}

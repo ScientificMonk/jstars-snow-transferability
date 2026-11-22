@@ -1,0 +1,93 @@
+{
+  "method": "GradientBoosting",
+  "group": "Folds",
+  "scenario": "LOGO-Nigardsbreen",
+  "seed": 0,
+  "features": "optical",
+  "excluded_samples": [
+    "28082021_T32VMP_norway_Nigardsbreen",
+    "20210828T104619_T32VMP_norway_Nigardsbreen"
+  ],
+  "data_version": "fix",
+  "dataset": "fold:glacier:Nigardsbreen",
+  "data": {
+    "fold": "fold:glacier:Nigardsbreen",
+    "source": {
+      "train": {
+        "file": "Mixed_norway_train.hdf5",
+        "bytes": 4378454189,
+        "mtime": "2026-11-20 23:09"
+      },
+      "val": {
+        "file": "Mixed_norway_val.hdf5",
+        "bytes": 2307212697,
+        "mtime": "2026-11-20 23:09"
+      },
+      "test": {
+        "file": "Mixed_norway_test.hdf5",
+        "bytes": 2359648511,
+        "mtime": "2026-11-20 23:09"
+      }
+    },
+    "val_fraction": 0.15,
+    "seed": 2026
+  },
+  "code_commit": "19d5633",
+  "host": "rslab-y2",
+  "python": "3.10.12",
+  "finished": "2026-11-21 04:41:34",
+  "params": {
+    "ccp_alpha": 0.0,
+    "criterion": "friedman_mse",
+    "init": null,
+    "learning_rate": 0.01,
+    "loss": "log_loss",
+    "max_depth": 3,
+    "max_features": null,
+    "max_leaf_nodes": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 1,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "n_estimators": 5000,
+    "n_iter_no_change": null,
+    "random_state": 0,
+    "subsample": 1.0,
+    "tol": 0.0001,
+    "validation_fraction": 0.1,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "train_pixels": 349769,
+  "train_snow_fraction": 0.3887622974019996,
+  "fit_seconds": 1674.8925287723541,
+  "predict_seconds": 33.729724645614624,
+  "model_file": "/mnt/ws_share/Prashant_mnt/snowline/R1_rerun_models_fix/GradientBoosting_Folds_LOGO-Nigardsbreen_seed0.joblib",
+  "val": {
+    "iou": 0.8398399696959477,
+    "precision": 0.8834235778304204,
+    "recall": 0.9445160951469456,
+    "f1": 0.9129489341779434,
+    "tp": 323697,
+    "fp": 42715,
+    "fn": 19015,
+    "tn": 2367085
+  },
+  "test": {
+    "iou": 0.8961667214810946,
+    "precision": 0.9083490043550487,
+    "recall": 0.9852553012860469,
+    "f1": 0.9452404277837967,
+    "tp": 3098155,
+    "fp": 312599,
+    "fn": 46365,
+    "tn": 8339361
+  },
+  "audit_test": {
+    "tiles": 180,
+    "pixels": 11796480,
+    "valid_pixels": 4483789,
+    "snow_pixels": 3144520,
+    "snow_on_invalid_pixels": 0
+  }
+}

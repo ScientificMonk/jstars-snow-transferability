@@ -1,0 +1,43 @@
+date,tiles,End-of-Summer|spatial,End-of-Summer|temporal,End-of-Summer|mixed,All-Year|spatial,All-Year|temporal,All-Year|mixed
+20170208,T32VMP,,,,test/train/val (7),train (7),
+20170211,T32VLP+T32VMP,,,,test/train/val (6),train (6),
+20170303,T32VLP+T32VMP,,,,test/train/val (6),train (6),train (1)
+20170414,T32VLP,,,,,,train (2)
+20170501,T32VMP,,,,,,train (2)
+20170822,T32VLP+T32VMP,test/train/val (15),train (15),test/train/val (15),test/train/val (11),train (11),test/train/val (15)
+20171018,T32VMP,,,,,,train (3)
+20180310,T32VLP+T32VMP,,,,,,train (5)
+20180411,T32VMP,,,,,,train (2)
+20180726,T32VLP+T32VMP,test/train/val (9),train (9),test/train/val (9),test/train/val (8),train (8),test/train/val (9)
+20181029,T32VMP,,,,,,train (1)
+20181118,T32VMP,,,,test/train/val (4),train (4),
+20181120,T32VLP+T32VMP,,,,test/train/val (9),train (9),
+20190121,T32VMP,,,,test/train/val (5),train (5),
+20190205,T32VMP,,,,test/train/val (6),train (6),
+20190422,T32VMP,,,,test/val (2),train (2),train (1)
+20190802,T32VMP,test/train/val (12),train (12),test/train/val (12),test/train/val (9),train (9),test/train/val (12)
+20190805,T32VMP,test/train/val (6),train (6),test/train/val (6),test/train/val (6),train (6),test/train/val (6)
+20190827,T32VLP,test/train/val (3),train (3),test/train/val (3),test/train (2),train (2),test/train/val (3)
+20191115,T32VMP,,,,test/train/val (7),train (7),
+20200321,T32VMP,,,,,,train (3)
+20200520,T32VMP,,,,,,train (1)
+20200826,T32VLP+T32VMP,test/train/val (15),test (15),test/train/val (14),test/train/val (11),test (11),test/train/val (14)
+20201015,T32VLP,,,,,,train (1)
+20210103,T32VLP+T32VMP,,,,test/train/val (5),test (5),
+20210113,T32VLP,,,,test/train (2),test (2),
+20210204,T32VMP,,,,test/train/val (6),test (6),
+20210205,T32VLP+T32VMP,,,,test/train/val (6),test (6),
+20210411,T32VLP,,,,,,train (1)
+20210430,T32VMP,,,,,,train (1)
+20210528,T32VMP,,,,,,train (1)
+20210722,T32VMP,test/train/val (12),train (12),test/train/val (12),test/train/val (9),test (9),test/train/val (12)
+20210826,T32VLP,test/train/val (3),train (3),test/train/val (3),test/train (2),test (2),test/train/val (3)
+20210828,T32VMP,test/train/val (10),train (10),test/train/val (10),test/train/val (7),test (7),test/train/val (10)
+20220312,T32VLP,,,,,,train (2)
+20220321,T32VMP,,,,,,train (1)
+20220401,T32VLP,,,,,,train (1)
+20220418,T32VMP,,,,,,train (1)
+20220423,T32VMP,,,,,,train (1)
+20220831,T32VLP+T32VMP,test/train/val (15),val (15),test/train/val (15),test/train/val (11),val (11),test/train/val (15)
+20221117,T32VLP+T32VMP,,,,test/train/val (6),val (6),
+20221204,T32VLP+T32VMP,,,,test/train/val (9),val (9),

@@ -1,0 +1,107 @@
+{
+  "method": "RandomForest+DEM",
+  "group": "End-of-Summer",
+  "scenario": "spatial",
+  "seed": 0,
+  "features": "dem",
+  "excluded_samples": [
+    "28082021_T32VMP_norway_Nigardsbreen",
+    "20210828T104619_T32VMP_norway_Nigardsbreen"
+  ],
+  "data_version": "fix",
+  "dataset": "Spatial_norway",
+  "data": {
+    "train": [
+      {
+        "file": "Spatial_norway_train.hdf5",
+        "bytes": 4955258238,
+        "mtime": "2026-11-20 23:08"
+      },
+      {
+        "file": "Spatial_norway_topo_train.hdf5",
+        "bytes": 39945926,
+        "mtime": "2026-11-17 22:55"
+      }
+    ],
+    "val": [
+      {
+        "file": "Spatial_norway_val.hdf5",
+        "bytes": 1546881944,
+        "mtime": "2026-11-20 23:08"
+      },
+      {
+        "file": "Spatial_norway_topo_val.hdf5",
+        "bytes": 15726542,
+        "mtime": "2026-11-17 22:56"
+      }
+    ],
+    "test": [
+      {
+        "file": "Spatial_norway_test.hdf5",
+        "bytes": 3146195231,
+        "mtime": "2026-11-20 23:08"
+      },
+      {
+        "file": "Spatial_norway_topo_test.hdf5",
+        "bytes": 39805789,
+        "mtime": "2026-11-17 22:57"
+      }
+    ]
+  },
+  "code_commit": "19d5633",
+  "host": "rslab-y3",
+  "python": "3.10.12",
+  "finished": "2026-11-21 02:01:06",
+  "params": {
+    "bootstrap": true,
+    "ccp_alpha": 0.0,
+    "class_weight": null,
+    "criterion": "gini",
+    "max_depth": null,
+    "max_features": "sqrt",
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 1,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "n_estimators": 100,
+    "n_jobs": 8,
+    "oob_score": false,
+    "random_state": 0,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "train_pixels": 249112,
+  "train_snow_fraction": 0.4156804971257908,
+  "fit_seconds": 4.342540264129639,
+  "predict_seconds": 9.732545852661133,
+  "model_file": "/mnt/ws_share/Prashant_mnt/snowline/R1_rerun_models_fix/RandomForest+DEM_End-of-Summer_spatial_seed0.joblib",
+  "val": {
+    "iou": 0.863649400702372,
+    "precision": 0.9051178352270883,
+    "recall": 0.9496236647287707,
+    "f1": 0.9268367756047675,
+    "tp": 1059931,
+    "fp": 111111,
+    "fn": 56228,
+    "tn": 6505978
+  },
+  "test": {
+    "iou": 0.8770625317049986,
+    "precision": 0.8986488930894686,
+    "recall": 0.9733421946762758,
+    "f1": 0.9345053954151793,
+    "tp": 3179542,
+    "fp": 358594,
+    "fn": 87081,
+    "tn": 11316991
+  },
+  "audit_test": {
+    "tiles": 228,
+    "pixels": 14942208,
+    "valid_pixels": 5352171,
+    "snow_pixels": 3266623,
+    "snow_on_invalid_pixels": 0
+  }
+}

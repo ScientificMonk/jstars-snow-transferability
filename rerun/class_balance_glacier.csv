@@ -1,0 +1,166 @@
+group,scenario,subset,no,glacier,rgi60,rgi70,spatial_subset,samples,valid_px,snow_px,snow_frac,valid_km2
+All-Year,mixed,test,1,Tunsbergdalsbreen,RGI60-08.00434,RGI2000-v7.0-G-08-01968,train,2,948792,529942,0.5585,94.879
+All-Year,mixed,test,2,Nigardsbreen,RGI60-08.01126,RGI2000-v7.0-G-08-01989,test,3,1118827,820155,0.733,111.883
+All-Year,mixed,test,3,Austdalsbreen,RGI60-08.01286,RGI2000-v7.0-G-08-02011,train,2,160642,64561,0.4019,16.064
+All-Year,mixed,test,4,Austerdalsbreen,RGI60-08.01106,RGI2000-v7.0-G-08-02322,val,2,395338,289071,0.7312,39.534
+All-Year,mixed,test,5,Holåbreen A,RGI60-08.00824,RGI2000-v7.0-G-08-02085,train,1,17397,919,0.0528,1.74
+All-Year,mixed,test,6,Holåbreen B,RGI60-08.00835,RGI2000-v7.0-G-08-03218,test,2,175190,62213,0.3551,17.519
+All-Year,mixed,test,7,Holåbreen C,RGI60-08.01245,RGI2000-v7.0-G-08-03243,val,2,120602,12849,0.1065,12.06
+All-Year,mixed,test,8,Juvfonne,RGI60-08.00868,RGI2000-v7.0-G-08-03172,train,1,1494,934,0.6252,0.149
+All-Year,mixed,test,9,Hellstugubreen,RGI60-08.00449,RGI2000-v7.0-G-08-03336,test,2,55874,9951,0.1781,5.587
+All-Year,mixed,test,10,Vestre Memurubreen,RGI60-08.00966,RGI2000-v7.0-G-08-03316,train,2,171138,95646,0.5589,17.114
+All-Year,mixed,test,11,Austre Memurubreen,RGI60-08.01013,RGI2000-v7.0-G-08-03318,val,1,58833,5149,0.0875,5.883
+All-Year,mixed,test,12,Memurubreen Ø A,RGI60-08.00952,RGI2000-v7.0-G-08-03319,train,1,1773,107,0.0603,0.177
+All-Year,mixed,test,13,Memurubreen Ø B,RGI60-08.01010,RGI2000-v7.0-G-08-03320,train,1,6471,205,0.0317,0.647
+All-Year,mixed,train,1,Tunsbergdalsbreen,RGI60-08.00434,RGI2000-v7.0-G-08-01968,train,11,2529334,1552903,0.614,252.933
+All-Year,mixed,train,2,Nigardsbreen,RGI60-08.01126,RGI2000-v7.0-G-08-01989,test,9,3083135,2379976,0.7719,308.314
+All-Year,mixed,train,3,Austdalsbreen,RGI60-08.01286,RGI2000-v7.0-G-08-02011,train,6,620130,521874,0.8416,62.013
+All-Year,mixed,train,4,Austerdalsbreen,RGI60-08.01106,RGI2000-v7.0-G-08-02322,val,7,1383668,1286183,0.9295,138.367
+All-Year,mixed,train,5,Holåbreen A,RGI60-08.00824,RGI2000-v7.0-G-08-02085,train,6,104382,18236,0.1747,10.438
+All-Year,mixed,train,6,Holåbreen B,RGI60-08.00835,RGI2000-v7.0-G-08-03218,test,4,350380,27096,0.0773,35.038
+All-Year,mixed,train,7,Holåbreen C,RGI60-08.01245,RGI2000-v7.0-G-08-03243,val,6,361806,209219,0.5783,36.181
+All-Year,mixed,train,8,Juvfonne,RGI60-08.00868,RGI2000-v7.0-G-08-03172,train,6,8964,2988,0.3333,0.896
+All-Year,mixed,train,9,Hellstugubreen,RGI60-08.00449,RGI2000-v7.0-G-08-03336,test,9,251433,159786,0.6355,25.143
+All-Year,mixed,train,10,Vestre Memurubreen,RGI60-08.00966,RGI2000-v7.0-G-08-03316,train,7,598983,383939,0.641,59.898
+All-Year,mixed,train,11,Austre Memurubreen,RGI60-08.01013,RGI2000-v7.0-G-08-03318,val,6,352998,208853,0.5917,35.3
+All-Year,mixed,train,12,Memurubreen Ø A,RGI60-08.00952,RGI2000-v7.0-G-08-03319,train,4,7092,107,0.0151,0.709
+All-Year,mixed,train,13,Memurubreen Ø B,RGI60-08.01010,RGI2000-v7.0-G-08-03320,train,6,38826,20347,0.5241,3.883
+All-Year,mixed,train,14,Baklibreen (not in Table I),,,,1,32913,32913,1.0,3.291
+All-Year,mixed,val,1,Tunsbergdalsbreen,RGI60-08.00434,RGI2000-v7.0-G-08-01968,train,2,948792,545313,0.5747,94.879
+All-Year,mixed,val,2,Nigardsbreen,RGI60-08.01126,RGI2000-v7.0-G-08-01989,test,3,1118827,781389,0.6984,111.883
+All-Year,mixed,val,3,Austdalsbreen,RGI60-08.01286,RGI2000-v7.0-G-08-02011,train,2,206710,127405,0.6163,20.671
+All-Year,mixed,val,4,Austerdalsbreen,RGI60-08.01106,RGI2000-v7.0-G-08-02322,val,2,395340,316840,0.8014,39.534
+All-Year,mixed,val,5,Holåbreen A,RGI60-08.00824,RGI2000-v7.0-G-08-02085,train,1,17397,7795,0.4481,1.74
+All-Year,mixed,val,6,Holåbreen B,RGI60-08.00835,RGI2000-v7.0-G-08-03218,test,2,175190,2742,0.0157,17.519
+All-Year,mixed,val,7,Holåbreen C,RGI60-08.01245,RGI2000-v7.0-G-08-03243,val,2,120602,38687,0.3208,12.06
+All-Year,mixed,val,8,Juvfonne,RGI60-08.00868,RGI2000-v7.0-G-08-03172,train,1,1494,404,0.2704,0.149
+All-Year,mixed,val,10,Vestre Memurubreen,RGI60-08.00966,RGI2000-v7.0-G-08-03316,train,1,85569,3913,0.0457,8.557
+All-Year,mixed,val,11,Austre Memurubreen,RGI60-08.01013,RGI2000-v7.0-G-08-03318,val,2,117666,34750,0.2953,11.767
+All-Year,mixed,val,12,Memurubreen Ø A,RGI60-08.00952,RGI2000-v7.0-G-08-03319,train,1,1773,133,0.075,0.177
+All-Year,mixed,val,13,Memurubreen Ø B,RGI60-08.01010,RGI2000-v7.0-G-08-03320,train,1,6471,373,0.0576,0.647
+All-Year,spatial,test,2,Nigardsbreen,RGI60-08.01126,RGI2000-v7.0-G-08-01989,test,21,7831789,6492520,0.829,783.179
+All-Year,spatial,test,6,Holåbreen B,RGI60-08.00835,RGI2000-v7.0-G-08-03218,test,21,1839495,1230786,0.6691,183.95
+All-Year,spatial,test,9,Hellstugubreen,RGI60-08.00449,RGI2000-v7.0-G-08-03336,test,14,328748,206116,0.627,32.875
+All-Year,spatial,train,1,Tunsbergdalsbreen,RGI60-08.00434,RGI2000-v7.0-G-08-01968,train,21,7273294,5474534,0.7527,727.329
+All-Year,spatial,train,3,Austdalsbreen,RGI60-08.01286,RGI2000-v7.0-G-08-02011,train,17,1710967,1437325,0.8401,171.097
+All-Year,spatial,train,5,Holåbreen A,RGI60-08.00824,RGI2000-v7.0-G-08-02085,train,20,57340,39259,0.6847,5.734
+All-Year,spatial,train,10,Vestre Memurubreen,RGI60-08.00966,RGI2000-v7.0-G-08-03316,train,14,1197966,825774,0.6893,119.797
+All-Year,spatial,val,7,Holåbreen C,RGI60-08.01245,RGI2000-v7.0-G-08-03243,val,20,1206020,863765,0.7162,120.602
+All-Year,spatial,val,11,Austre Memurubreen,RGI60-08.01013,RGI2000-v7.0-G-08-03318,val,14,823662,542917,0.6592,82.366
+All-Year,temporal,test,1,Tunsbergdalsbreen,RGI60-08.00434,RGI2000-v7.0-G-08-01968,train,7,2552480,2003097,0.7848,255.248
+All-Year,temporal,test,2,Nigardsbreen,RGI60-08.01126,RGI2000-v7.0-G-08-01989,test,7,2656154,2292133,0.863,265.615
+All-Year,temporal,test,3,Austdalsbreen,RGI60-08.01286,RGI2000-v7.0-G-08-02011,train,4,367352,276655,0.7531,36.735
+All-Year,temporal,test,5,Holåbreen A,RGI60-08.00824,RGI2000-v7.0-G-08-02085,train,5,14335,8403,0.5862,1.433
+All-Year,temporal,test,6,Holåbreen B,RGI60-08.00835,RGI2000-v7.0-G-08-03218,test,5,437975,239582,0.547,43.797
+All-Year,temporal,test,7,Holåbreen C,RGI60-08.01245,RGI2000-v7.0-G-08-03243,val,5,301505,193779,0.6427,30.151
+All-Year,temporal,test,9,Hellstugubreen,RGI60-08.00449,RGI2000-v7.0-G-08-03336,test,5,117410,58283,0.4964,11.741
+All-Year,temporal,test,10,Vestre Memurubreen,RGI60-08.00966,RGI2000-v7.0-G-08-03316,train,5,427845,261480,0.6112,42.785
+All-Year,temporal,test,11,Austre Memurubreen,RGI60-08.01013,RGI2000-v7.0-G-08-03318,val,5,294165,159706,0.5429,29.417
+All-Year,temporal,train,1,Tunsbergdalsbreen,RGI60-08.00434,RGI2000-v7.0-G-08-01968,train,10,3207376,2241872,0.699,320.738
+All-Year,temporal,train,2,Nigardsbreen,RGI60-08.01126,RGI2000-v7.0-G-08-01989,test,10,3638308,2870493,0.789,363.831
+All-Year,temporal,train,3,Austdalsbreen,RGI60-08.01286,RGI2000-v7.0-G-08-02011,train,10,1033550,888129,0.8593,103.355
+All-Year,temporal,train,5,Holåbreen A,RGI60-08.00824,RGI2000-v7.0-G-08-02085,train,12,34404,25047,0.728,3.44
+All-Year,temporal,train,6,Holåbreen B,RGI60-08.00835,RGI2000-v7.0-G-08-03218,test,13,1138735,813777,0.7146,113.874
+All-Year,temporal,train,7,Holåbreen C,RGI60-08.01245,RGI2000-v7.0-G-08-03243,val,12,723612,536127,0.7409,72.361
+All-Year,temporal,train,9,Hellstugubreen,RGI60-08.00449,RGI2000-v7.0-G-08-03336,test,7,164374,123290,0.7501,16.437
+All-Year,temporal,train,10,Vestre Memurubreen,RGI60-08.00966,RGI2000-v7.0-G-08-03316,train,7,598983,472299,0.7885,59.898
+All-Year,temporal,train,11,Austre Memurubreen,RGI60-08.01013,RGI2000-v7.0-G-08-03318,val,7,411831,319229,0.7751,41.183
+All-Year,temporal,val,1,Tunsbergdalsbreen,RGI60-08.00434,RGI2000-v7.0-G-08-01968,train,4,1513438,1229565,0.8124,151.344
+All-Year,temporal,val,2,Nigardsbreen,RGI60-08.01126,RGI2000-v7.0-G-08-01989,test,4,1537327,1329894,0.8651,153.733
+All-Year,temporal,val,3,Austdalsbreen,RGI60-08.01286,RGI2000-v7.0-G-08-02011,train,3,310065,272541,0.879,31.007
+All-Year,temporal,val,5,Holåbreen A,RGI60-08.00824,RGI2000-v7.0-G-08-02085,train,3,8601,5809,0.6754,0.86
+All-Year,temporal,val,6,Holåbreen B,RGI60-08.00835,RGI2000-v7.0-G-08-03218,test,3,262785,177427,0.6752,26.279
+All-Year,temporal,val,7,Holåbreen C,RGI60-08.01245,RGI2000-v7.0-G-08-03243,val,3,180903,133859,0.7399,18.09
+All-Year,temporal,val,9,Hellstugubreen,RGI60-08.00449,RGI2000-v7.0-G-08-03336,test,2,46964,24543,0.5226,4.696
+All-Year,temporal,val,10,Vestre Memurubreen,RGI60-08.00966,RGI2000-v7.0-G-08-03316,train,2,171138,91995,0.5375,17.114
+All-Year,temporal,val,11,Austre Memurubreen,RGI60-08.01013,RGI2000-v7.0-G-08-03318,val,2,117666,63982,0.5438,11.767
+End-of-Summer,mixed,test,1,Tunsbergdalsbreen,RGI60-08.00434,RGI2000-v7.0-G-08-01968,train,2,948792,529942,0.5585,94.879
+End-of-Summer,mixed,test,2,Nigardsbreen,RGI60-08.01126,RGI2000-v7.0-G-08-01989,test,3,1118827,820155,0.733,111.883
+End-of-Summer,mixed,test,3,Austdalsbreen,RGI60-08.01286,RGI2000-v7.0-G-08-02011,train,2,160642,64561,0.4019,16.064
+End-of-Summer,mixed,test,4,Austerdalsbreen,RGI60-08.01106,RGI2000-v7.0-G-08-02322,val,2,395338,289071,0.7312,39.534
+End-of-Summer,mixed,test,5,Holåbreen A,RGI60-08.00824,RGI2000-v7.0-G-08-02085,train,1,17397,919,0.0528,1.74
+End-of-Summer,mixed,test,6,Holåbreen B,RGI60-08.00835,RGI2000-v7.0-G-08-03218,test,2,175190,62213,0.3551,17.519
+End-of-Summer,mixed,test,7,Holåbreen C,RGI60-08.01245,RGI2000-v7.0-G-08-03243,val,2,120602,12849,0.1065,12.06
+End-of-Summer,mixed,test,8,Juvfonne,RGI60-08.00868,RGI2000-v7.0-G-08-03172,train,1,1494,934,0.6252,0.149
+End-of-Summer,mixed,test,9,Hellstugubreen,RGI60-08.00449,RGI2000-v7.0-G-08-03336,test,2,55874,9951,0.1781,5.587
+End-of-Summer,mixed,test,10,Vestre Memurubreen,RGI60-08.00966,RGI2000-v7.0-G-08-03316,train,2,171138,95646,0.5589,17.114
+End-of-Summer,mixed,test,11,Austre Memurubreen,RGI60-08.01013,RGI2000-v7.0-G-08-03318,val,1,58833,5149,0.0875,5.883
+End-of-Summer,mixed,test,12,Memurubreen Ø A,RGI60-08.00952,RGI2000-v7.0-G-08-03319,train,1,1773,107,0.0603,0.177
+End-of-Summer,mixed,test,13,Memurubreen Ø B,RGI60-08.01010,RGI2000-v7.0-G-08-03320,train,1,6471,205,0.0317,0.647
+End-of-Summer,mixed,train,1,Tunsbergdalsbreen,RGI60-08.00434,RGI2000-v7.0-G-08-01968,train,9,1580542,604111,0.3822,158.054
+End-of-Summer,mixed,train,2,Nigardsbreen,RGI60-08.01126,RGI2000-v7.0-G-08-01989,test,7,2246135,1542976,0.6869,224.614
+End-of-Summer,mixed,train,3,Austdalsbreen,RGI60-08.01286,RGI2000-v7.0-G-08-02011,train,4,413420,315164,0.7623,41.342
+End-of-Summer,mixed,train,4,Austerdalsbreen,RGI60-08.01106,RGI2000-v7.0-G-08-02322,val,2,395318,297833,0.7534,39.532
+End-of-Summer,mixed,train,5,Holåbreen A,RGI60-08.00824,RGI2000-v7.0-G-08-02085,train,6,104382,18236,0.1747,10.438
+End-of-Summer,mixed,train,6,Holåbreen B,RGI60-08.00835,RGI2000-v7.0-G-08-03218,test,4,350380,27096,0.0773,35.038
+End-of-Summer,mixed,train,7,Holåbreen C,RGI60-08.01245,RGI2000-v7.0-G-08-03243,val,4,241204,88617,0.3674,24.12
+End-of-Summer,mixed,train,8,Juvfonne,RGI60-08.00868,RGI2000-v7.0-G-08-03172,train,4,5976,0,0.0,0.598
+End-of-Summer,mixed,train,9,Hellstugubreen,RGI60-08.00449,RGI2000-v7.0-G-08-03336,test,4,111748,20101,0.1799,11.175
+End-of-Summer,mixed,train,10,Vestre Memurubreen,RGI60-08.00966,RGI2000-v7.0-G-08-03316,train,3,256707,41663,0.1623,25.671
+End-of-Summer,mixed,train,11,Austre Memurubreen,RGI60-08.01013,RGI2000-v7.0-G-08-03318,val,3,176499,32354,0.1833,17.65
+End-of-Summer,mixed,train,12,Memurubreen Ø A,RGI60-08.00952,RGI2000-v7.0-G-08-03319,train,4,7092,107,0.0151,0.709
+End-of-Summer,mixed,train,13,Memurubreen Ø B,RGI60-08.01010,RGI2000-v7.0-G-08-03320,train,3,19413,934,0.0481,1.941
+End-of-Summer,mixed,val,1,Tunsbergdalsbreen,RGI60-08.00434,RGI2000-v7.0-G-08-01968,train,2,948792,545313,0.5747,94.879
+End-of-Summer,mixed,val,2,Nigardsbreen,RGI60-08.01126,RGI2000-v7.0-G-08-01989,test,3,1118827,781389,0.6984,111.883
+End-of-Summer,mixed,val,3,Austdalsbreen,RGI60-08.01286,RGI2000-v7.0-G-08-02011,train,2,206710,127405,0.6163,20.671
+End-of-Summer,mixed,val,4,Austerdalsbreen,RGI60-08.01106,RGI2000-v7.0-G-08-02322,val,2,395340,316840,0.8014,39.534
+End-of-Summer,mixed,val,5,Holåbreen A,RGI60-08.00824,RGI2000-v7.0-G-08-02085,train,1,17397,7795,0.4481,1.74
+End-of-Summer,mixed,val,6,Holåbreen B,RGI60-08.00835,RGI2000-v7.0-G-08-03218,test,2,175190,2742,0.0157,17.519
+End-of-Summer,mixed,val,7,Holåbreen C,RGI60-08.01245,RGI2000-v7.0-G-08-03243,val,2,120602,38687,0.3208,12.06
+End-of-Summer,mixed,val,8,Juvfonne,RGI60-08.00868,RGI2000-v7.0-G-08-03172,train,1,1494,404,0.2704,0.149
+End-of-Summer,mixed,val,10,Vestre Memurubreen,RGI60-08.00966,RGI2000-v7.0-G-08-03316,train,1,85569,3913,0.0457,8.557
+End-of-Summer,mixed,val,11,Austre Memurubreen,RGI60-08.01013,RGI2000-v7.0-G-08-03318,val,2,117666,34750,0.2953,11.767
+End-of-Summer,mixed,val,12,Memurubreen Ø A,RGI60-08.00952,RGI2000-v7.0-G-08-03319,train,1,1773,133,0.075,0.177
+End-of-Summer,mixed,val,13,Memurubreen Ø B,RGI60-08.01010,RGI2000-v7.0-G-08-03320,train,1,6471,373,0.0576,0.647
+End-of-Summer,spatial,test,2,Nigardsbreen,RGI60-08.01126,RGI2000-v7.0-G-08-01989,test,13,4483789,3144520,0.7013,448.379
+End-of-Summer,spatial,test,6,Holåbreen B,RGI60-08.00835,RGI2000-v7.0-G-08-03218,test,8,700760,92051,0.1314,70.076
+End-of-Summer,spatial,test,9,Hellstugubreen,RGI60-08.00449,RGI2000-v7.0-G-08-03336,test,6,167622,30052,0.1793,16.762
+End-of-Summer,spatial,train,1,Tunsbergdalsbreen,RGI60-08.00434,RGI2000-v7.0-G-08-01968,train,13,3478126,1679366,0.4828,347.813
+End-of-Summer,spatial,train,3,Austdalsbreen,RGI60-08.01286,RGI2000-v7.0-G-08-02011,train,8,780772,507130,0.6495,78.077
+End-of-Summer,spatial,train,5,Holåbreen A,RGI60-08.00824,RGI2000-v7.0-G-08-02085,train,8,139176,26950,0.1936,13.918
+End-of-Summer,spatial,train,8,Juvfonne,RGI60-08.00868,RGI2000-v7.0-G-08-03172,train,6,8964,1338,0.1493,0.896
+End-of-Summer,spatial,train,10,Vestre Memurubreen,RGI60-08.00966,RGI2000-v7.0-G-08-03316,train,6,513414,141222,0.2751,51.341
+End-of-Summer,spatial,train,12,Memurubreen Ø A,RGI60-08.00952,RGI2000-v7.0-G-08-03319,train,6,10638,347,0.0326,1.064
+End-of-Summer,spatial,train,13,Memurubreen Ø B,RGI60-08.01010,RGI2000-v7.0-G-08-03320,train,6,38826,1512,0.0389,3.883
+End-of-Summer,spatial,val,4,Austerdalsbreen,RGI60-08.01106,RGI2000-v7.0-G-08-02322,val,6,1185996,903744,0.762,118.6
+End-of-Summer,spatial,val,7,Holåbreen C,RGI60-08.01245,RGI2000-v7.0-G-08-03243,val,8,482408,140153,0.2905,48.241
+End-of-Summer,spatial,val,11,Austre Memurubreen,RGI60-08.01013,RGI2000-v7.0-G-08-03318,val,6,352998,72253,0.2047,35.3
+End-of-Summer,temporal,test,1,Tunsbergdalsbreen,RGI60-08.00434,RGI2000-v7.0-G-08-01968,train,2,564646,322755,0.5716,56.465
+End-of-Summer,temporal,test,2,Nigardsbreen,RGI60-08.01126,RGI2000-v7.0-G-08-01989,test,2,700327,540445,0.7717,70.033
+End-of-Summer,temporal,test,3,Austdalsbreen,RGI60-08.01286,RGI2000-v7.0-G-08-02011,train,1,103355,87250,0.8442,10.335
+End-of-Summer,temporal,test,4,Austerdalsbreen,RGI60-08.01106,RGI2000-v7.0-G-08-02322,val,1,197670,165401,0.8368,19.767
+End-of-Summer,temporal,test,5,Holåbreen A,RGI60-08.00824,RGI2000-v7.0-G-08-02085,train,1,17397,13285,0.7636,1.74
+End-of-Summer,temporal,test,6,Holåbreen B,RGI60-08.00835,RGI2000-v7.0-G-08-03218,test,1,87595,60034,0.6854,8.76
+End-of-Summer,temporal,test,7,Holåbreen C,RGI60-08.01245,RGI2000-v7.0-G-08-03243,val,1,60301,42253,0.7007,6.03
+End-of-Summer,temporal,test,8,Juvfonne,RGI60-08.00868,RGI2000-v7.0-G-08-03172,train,1,1494,404,0.2704,0.149
+End-of-Summer,temporal,test,9,Hellstugubreen,RGI60-08.00449,RGI2000-v7.0-G-08-03336,test,1,27937,7763,0.2779,2.794
+End-of-Summer,temporal,test,10,Vestre Memurubreen,RGI60-08.00966,RGI2000-v7.0-G-08-03316,train,1,85569,55105,0.644,8.557
+End-of-Summer,temporal,test,11,Austre Memurubreen,RGI60-08.01013,RGI2000-v7.0-G-08-03318,val,1,58833,21030,0.3575,5.883
+End-of-Summer,temporal,test,12,Memurubreen Ø A,RGI60-08.00952,RGI2000-v7.0-G-08-03319,train,1,1773,133,0.075,0.177
+End-of-Summer,temporal,test,13,Memurubreen Ø B,RGI60-08.01010,RGI2000-v7.0-G-08-03320,train,1,6471,0,0.0,0.647
+End-of-Summer,temporal,train,1,Tunsbergdalsbreen,RGI60-08.00434,RGI2000-v7.0-G-08-01968,train,9,2348834,1075838,0.458,234.883
+End-of-Summer,temporal,train,2,Nigardsbreen,RGI60-08.01126,RGI2000-v7.0-G-08-01989,test,9,3083135,2111181,0.6848,308.314
+End-of-Summer,temporal,train,3,Austdalsbreen,RGI60-08.01286,RGI2000-v7.0-G-08-02011,train,6,574062,354049,0.6167,57.406
+End-of-Summer,temporal,train,4,Austerdalsbreen,RGI60-08.01106,RGI2000-v7.0-G-08-02322,val,4,790656,586904,0.7423,79.066
+End-of-Summer,temporal,train,5,Holåbreen A,RGI60-08.00824,RGI2000-v7.0-G-08-02085,train,6,104382,12746,0.1221,10.438
+End-of-Summer,temporal,train,6,Holåbreen B,RGI60-08.00835,RGI2000-v7.0-G-08-03218,test,6,525570,29780,0.0567,52.557
+End-of-Summer,temporal,train,7,Holåbreen C,RGI60-08.01245,RGI2000-v7.0-G-08-03243,val,6,361806,84643,0.2339,36.181
+End-of-Summer,temporal,train,8,Juvfonne,RGI60-08.00868,RGI2000-v7.0-G-08-03172,train,4,5976,934,0.1563,0.598
+End-of-Summer,temporal,train,9,Hellstugubreen,RGI60-08.00449,RGI2000-v7.0-G-08-03336,test,4,111748,21096,0.1888,11.175
+End-of-Summer,temporal,train,10,Vestre Memurubreen,RGI60-08.00966,RGI2000-v7.0-G-08-03316,train,4,342276,79691,0.2328,34.228
+End-of-Summer,temporal,train,11,Austre Memurubreen,RGI60-08.01013,RGI2000-v7.0-G-08-03318,val,4,235332,46074,0.1958,23.533
+End-of-Summer,temporal,train,12,Memurubreen Ø A,RGI60-08.00952,RGI2000-v7.0-G-08-03319,train,4,7092,214,0.0302,0.709
+End-of-Summer,temporal,train,13,Memurubreen Ø B,RGI60-08.01010,RGI2000-v7.0-G-08-03320,train,4,25884,1512,0.0584,2.588
+End-of-Summer,temporal,val,1,Tunsbergdalsbreen,RGI60-08.00434,RGI2000-v7.0-G-08-01968,train,2,564646,280773,0.4973,56.465
+End-of-Summer,temporal,val,2,Nigardsbreen,RGI60-08.01126,RGI2000-v7.0-G-08-01989,test,2,700327,492894,0.7038,70.033
+End-of-Summer,temporal,val,3,Austdalsbreen,RGI60-08.01286,RGI2000-v7.0-G-08-02011,train,1,103355,65831,0.6369,10.335
+End-of-Summer,temporal,val,4,Austerdalsbreen,RGI60-08.01106,RGI2000-v7.0-G-08-02322,val,1,197670,151439,0.7661,19.767
+End-of-Summer,temporal,val,5,Holåbreen A,RGI60-08.00824,RGI2000-v7.0-G-08-02085,train,1,17397,919,0.0528,1.74
+End-of-Summer,temporal,val,6,Holåbreen B,RGI60-08.00835,RGI2000-v7.0-G-08-03218,test,1,87595,2237,0.0255,8.76
+End-of-Summer,temporal,val,7,Holåbreen C,RGI60-08.01245,RGI2000-v7.0-G-08-03243,val,1,60301,13257,0.2198,6.03
+End-of-Summer,temporal,val,8,Juvfonne,RGI60-08.00868,RGI2000-v7.0-G-08-03172,train,1,1494,0,0.0,0.149
+End-of-Summer,temporal,val,9,Hellstugubreen,RGI60-08.00449,RGI2000-v7.0-G-08-03336,test,1,27937,1193,0.0427,2.794
+End-of-Summer,temporal,val,10,Vestre Memurubreen,RGI60-08.00966,RGI2000-v7.0-G-08-03316,train,1,85569,6426,0.0751,8.557
+End-of-Summer,temporal,val,11,Austre Memurubreen,RGI60-08.01013,RGI2000-v7.0-G-08-03318,val,1,58833,5149,0.0875,5.883
+End-of-Summer,temporal,val,12,Memurubreen Ø A,RGI60-08.00952,RGI2000-v7.0-G-08-03319,train,1,1773,0,0.0,0.177
+End-of-Summer,temporal,val,13,Memurubreen Ø B,RGI60-08.01010,RGI2000-v7.0-G-08-03320,train,1,6471,0,0.0,0.647

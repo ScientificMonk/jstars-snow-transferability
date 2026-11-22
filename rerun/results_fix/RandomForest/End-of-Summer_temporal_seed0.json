@@ -1,0 +1,86 @@
+{
+  "method": "RandomForest",
+  "group": "End-of-Summer",
+  "scenario": "temporal",
+  "seed": 0,
+  "features": "optical",
+  "excluded_samples": [
+    "28082021_T32VMP_norway_Nigardsbreen",
+    "20210828T104619_T32VMP_norway_Nigardsbreen"
+  ],
+  "data_version": "fix",
+  "dataset": "Temporal_norway",
+  "data": {
+    "train": {
+      "file": "Temporal_norway_train.hdf5",
+      "bytes": 6842973085,
+      "mtime": "2026-11-20 23:08"
+    },
+    "val": {
+      "file": "Temporal_norway_val.hdf5",
+      "bytes": 1402692031,
+      "mtime": "2026-11-20 23:09"
+    },
+    "test": {
+      "file": "Temporal_norway_test.hdf5",
+      "bytes": 1402692031,
+      "mtime": "2026-11-20 23:09"
+    }
+  },
+  "code_commit": "19d5633",
+  "host": "rslab-y1",
+  "python": "3.10.12",
+  "finished": "2026-11-21 00:07:13",
+  "params": {
+    "bootstrap": true,
+    "ccp_alpha": 0.0,
+    "class_weight": null,
+    "criterion": "gini",
+    "max_depth": null,
+    "max_features": "sqrt",
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 1,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "n_estimators": 100,
+    "n_jobs": 5,
+    "oob_score": false,
+    "random_state": 0,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "train_pixels": 380012,
+  "train_snow_fraction": 0.43393366525267624,
+  "fit_seconds": 12.150315523147583,
+  "predict_seconds": 7.529264211654663,
+  "model_file": "/mnt/ws_share/Prashant_mnt/snowline/R1_rerun_models_fix/RandomForest_End-of-Summer_temporal_seed0.joblib",
+  "val": {
+    "iou": 0.8926721687016202,
+    "precision": 0.9240222119006294,
+    "recall": 0.9633846280528331,
+    "f1": 0.9432929626835443,
+    "tp": 982766,
+    "fp": 80808,
+    "fn": 37352,
+    "tn": 5911426
+  },
+  "test": {
+    "iou": 0.863607760242291,
+    "precision": 0.8873475426407843,
+    "recall": 0.969951924903751,
+    "f1": 0.9268127968409102,
+    "tp": 1276319,
+    "fp": 162034,
+    "fn": 39539,
+    "tn": 5534460
+  },
+  "audit_test": {
+    "tiles": 107,
+    "pixels": 7012352,
+    "valid_pixels": 1913368,
+    "snow_pixels": 1315858,
+    "snow_on_invalid_pixels": 0
+  }
+}

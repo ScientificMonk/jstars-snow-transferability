@@ -1,0 +1,110 @@
+{
+ "End-of-Summer|spatial|train": {
+  "tiles": 378,
+  "valid": 4969916,
+  "snow": 2357865,
+  "ratio": 0.47442753559617507
+ },
+ "End-of-Summer|spatial|val": {
+  "tiles": 118,
+  "valid": 2021402,
+  "snow": 1116150,
+  "ratio": 0.5521662687580204
+ },
+ "End-of-Summer|spatial|test": {
+  "tiles": 228,
+  "valid": 5352171,
+  "snow": 3266623,
+  "ratio": 0.6103360673640659
+ },
+ "End-of-Summer|temporal|train": {
+  "tiles": 510,
+  "valid": 8516753,
+  "snow": 4404662,
+  "ratio": 0.5171762055327893
+ },
+ "End-of-Summer|temporal|val": {
+  "tiles": 107,
+  "valid": 1913368,
+  "snow": 1020118,
+  "ratio": 0.533153057854004
+ },
+ "End-of-Summer|temporal|test": {
+  "tiles": 107,
+  "valid": 1913368,
+  "snow": 1315858,
+  "ratio": 0.687718201621434
+ },
+ "End-of-Summer|mixed|train": {
+  "tiles": 334,
+  "valid": 5908816,
+  "snow": 2989192,
+  "ratio": 0.5058867969488303
+ },
+ "End-of-Summer|mixed|val": {
+  "tiles": 176,
+  "valid": 3195831,
+  "snow": 1859744,
+  "ratio": 0.5819281432591398
+ },
+ "End-of-Summer|mixed|test": {
+  "tiles": 180,
+  "valid": 3232371,
+  "snow": 1891702,
+  "ratio": 0.5852366575495201
+ },
+ "All-Year|spatial|train": {
+  "tiles": 1087,
+  "valid": 10239567,
+  "snow": 7776892,
+  "ratio": 0.7594942247069627
+ },
+ "All-Year|spatial|val": {
+  "tiles": 192,
+  "valid": 2029682,
+  "snow": 1406682,
+  "ratio": 0.6930553653232379
+ },
+ "All-Year|spatial|test": {
+  "tiles": 488,
+  "valid": 10000032,
+  "snow": 7929422,
+  "ratio": 0.7929396625930797
+ },
+ "All-Year|temporal|train": {
+  "tiles": 883,
+  "valid": 10951173,
+  "snow": 8290263,
+  "ratio": 0.7570205493055402
+ },
+ "All-Year|temporal|val": {
+  "tiles": 303,
+  "valid": 4148887,
+  "snow": 3329615,
+  "ratio": 0.8025321007778713
+ },
+ "All-Year|temporal|test": {
+  "tiles": 581,
+  "valid": 7169221,
+  "snow": 5493118,
+  "ratio": 0.7662084904343164
+ },
+ "All-Year|mixed|train": {
+  "tiles": 548,
+  "valid": 9724044,
+  "snow": 6804420,
+  "ratio": 0.6997520784562472
+ },
+ "All-Year|mixed|val": {
+  "tiles": 176,
+  "valid": 3195831,
+  "snow": 1859744,
+  "ratio": 0.5819281432591398
+ },
+ "All-Year|mixed|test": {
+  "tiles": 180,
+  "valid": 3232371,
+  "snow": 1891702,
+  "ratio": 0.5852366575495201
+ }
+}

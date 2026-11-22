@@ -1,0 +1,13 @@
+# Pinned environment for reusing the paper's SAVED models (sklearn 1.2.0 pickles).
+# Mirrors the RSLab TF Docker container the experiments ran in (see svc_rf_xgb/environment.yml).
+# CPU stack — sufficient for thresholds, K-means, SVM/RF/GB inference + all figures/tables.
+# U-Net (.h5) needs tensorflow==2.13 / keras==2.13.1 (add separately; GPU via HPC Docker).
+numpy==1.26.4
+scikit-learn==1.2.0
+scipy==1.15.3
+h5py==3.7.0
+joblib==1.3.2
+pandas==2.2.3
+matplotlib==3.10.8
+rasterio==1.4.3
+PyYAML==6.0.2
