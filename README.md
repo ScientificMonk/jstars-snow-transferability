@@ -22,7 +22,7 @@ and all-year Sentinel-2 Level-1C imagery (six scenarios).
 | `rerun/build_topo*.py` | ArcticDEM elevation and slope channels for the topography experiment |
 | `rerun/build_fix.py`, `verify_fix.py`, `check_offset_*.py`, `fix_inventory.py` | Radiometric check and correction of the stored scenes against the Level-1C products (Sec. III-A) |
 | `rerun/ts_*.py`, `fig7_region.py` | Nigardsbreen time series 2015-2026 and regional snowline maps |
-| `rerun/figures/` | Figure scripts (Figs. 3, 6, 8-10) |
+| `rerun/figures/` | Figure scripts: `fig3_class_balance.py` (Fig. 3), `fig6_topo_bars.py` (Fig. 6, IoU with optical, +DEM and +DEM+slope input), `ts_figures.py` (Figs. 8-10; Fig. 9c with elevation on the vertical axis, `TS_9C=lines` for the horizontal version) |
 | `rerun/class_balance_r1.py`, `count_labels.py`, `labels_by_date.py`, `dates_by_scenario.py`, `export_splits.py`, `check_patch_overlap.py` | Data composition, label counts, split export, patch non-overlap check |
 | `rerun/results_fix/`, `rerun/results_fix_persample/` | Per-run results (JSON) of all methods and scenarios on the corrected data |
 | `rerun/RERUN_*_fix.*`, `rerun/RERUN_PERSAMPLE.*` | Result tables as reported in the paper |

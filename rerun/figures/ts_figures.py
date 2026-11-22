@@ -137,11 +137,9 @@ def band_fraction(z, s, bins, min_px=50):
     return np.array([s[idx == b].mean() if (idx == b).sum() >= min_px else np.nan for b in range(len(bins) - 1)])
 
 
-HEAT = os.environ.get("TS_9C", "lines") == "heatmap"
-if HEAT:                                                       # year x elevation-band heatmap
-    SUF9 = "_heatmap"
-else:
-    SUF9 = ""
+MODE9 = os.environ.get("TS_9C", "swap")      # swap (published R1): elevation on the y-axis; lines: elevation on x; heatmap
+HEAT, SWAP = MODE9 == "heatmap", MODE9 == "swap"
+SUF9 = {"heatmap": "_heatmap", "lines": "_lines"}.get(MODE9, "")
 if HEAT:
     F = np.array([band_fraction(dem[valid[n] & np.isfinite(dem)], snow[n][valid[n] & np.isfinite(dem)], B10)
                   for n in range(len(dates))])
@@ -166,6 +164,16 @@ if HEAT:
     a3.legend(handles=[Line2D([], [], marker="D", ls="none", color=MAG, mec="white", ms=6, label="SLA (as in a)"),
                        Line2D([], [], color="#1f1f1e", lw=2.2, label="50 % snow cover reached")],
               loc="lower left", fontsize=8, frameon=True, framealpha=0.92, handlelength=1.5)
+elif SWAP:
+    for n, d in enumerate(dates):
+        v = valid[n] & np.isfinite(dem)
+        f = band_fraction(dem[v], snow[n][v], B10)
+        a3.plot(f, B10[:-1] + BW / 2, "-", marker=MK[n], ms=3.5, color=YC[n], lw=1.0, label=d[:4])
+    a3.axvline(0.5, color="#2ca02c", lw=1.0, ls="--", zorder=0)
+    a3.set_ylim(1250, 1950); a3.set_xlim(-0.02, 1.02)
+    a3.set_ylabel("Elevation (m a.s.l.)"); a3.set_xlabel("Snow-cover fraction")
+    a3.set_title(f"(c) U-Net snow-cover fraction per {BW} m elevation band", fontsize=9.5, loc="left"); clean(a3)
+    a3.legend(loc="upper left", ncol=2, fontsize=8, frameon=True, framealpha=0.9, handlelength=1.8, columnspacing=1.0)
 else:
     for n, d in enumerate(dates):
         v = valid[n] & np.isfinite(dem)
