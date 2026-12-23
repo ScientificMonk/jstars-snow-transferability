@@ -3,7 +3,7 @@
 Code, configurations, random seeds, split assignments and per-run results for the paper
 
 > P. Pandit et al., "Assessing Spatial and Temporal Transferability of Snow Cover Mapping Models on Norwegian
-> Glaciers Using Sentinel-2 Imagery," *IEEE J. Sel. Topics Appl. Earth Observ. Remote Sens.* (under revision,
+> Glaciers Using Sentinel-2 Imagery," *IEEE J. Sel. Topics Appl. Earth Observ. Remote Sens.* (accepted,
 > manuscript JSTARS-2026-05832).
 
 Seven methods (NIR threshold, SNOMAP, K-means, SVM, Random Forest, Gradient Boosting, U-Net) are compared on 13
@@ -68,9 +68,8 @@ U-Net runs on a GPU (see `hpc/` and `rerun/submit_all.sh`).
   credentials are read from `CDSE_USERNAME` / `CDSE_PASSWORD` or a prompt, never stored).
 * ArcticDEM: Polar Geospatial Center. RGI 7.0 outlines: NSIDC.
 * NVE glaciological mass balance of Nigardsbreen: NVE climate-indicator products.
-* **Reference snow masks, split assignments, trained models and result files** are deposited on Zenodo
-  upon acceptance of the paper (DOI: [10.5281/zenodo.24448827](https://doi.org/10.5281/zenodo.24448827)); until then they are available from the corresponding author
-  on reasonable request.
+* **Reference snow masks, split assignments, trained models and result files** are available on Zenodo
+  (DOI: [10.5281/zenodo.24448827](https://doi.org/10.5281/zenodo.24448827)).
 
 ## Notes
 
@@ -89,6 +88,6 @@ The code is released under the [MIT License](LICENSE). The data and models on Ze
   title   = {Assessing Spatial and Temporal Transferability of Snow Cover Mapping Models on Norwegian
              Glaciers Using Sentinel-2 Imagery},
   journal = {IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing},
-  note    = {Under review (manuscript JSTARS-2026-05832)}
+  note    = {Accepted for publication, 2026 (manuscript JSTARS-2026-05832)}
 }
 ```
